@@ -1,0 +1,53 @@
+2026-05-07 14:13:46 ERROR FILE Schedule updated user=asmith ip=10.0.16.88
+2026-05-07 14:14:40 WARN WIFI Disk usage exceeded threshold user=lturner ip=192.168.5.90
+2026-05-07 14:16:05 WARN API Failed login attempt user=admin01 ip=192.168.5.90
+2026-05-07 14:16:47 WARN EMAIL Snapshot created user=rwilson ip=10.0.14.22
+2026-05-07 14:17:36 ERROR PRINT Request completed user=mbrown ip=192.168.5.90
+2026-05-07 14:18:44 WARN AUTH Guest network enabled user=jdoe ip=192.168.2.44
+2026-05-07 14:19:28 INFO BACKUP Device connected user=teacherA ip=10.0.16.88
+2026-05-07 14:19:57 INFO PRINT Printer offline user=admin01 ip=10.0.14.22
+2026-05-07 14:21:14 INFO DB Schedule updated user=teacherA ip=10.0.14.22
+2026-05-07 14:22:25 WARN WIFI Schedule updated user=student22 ip=192.168.5.90
+2026-05-07 14:22:48 ERROR DHCP Unauthorized request detected user=asmith ip=10.0.14.22
+2026-05-07 14:24:00 ERROR LMS Device connected user=jdoe ip=10.0.14.22
+2026-05-07 14:24:39 WARN DB Schedule updated user=kmiller ip=192.168.5.90
+2026-05-07 14:26:01 INFO BACKUP Device connected user=rwilson ip=192.168.2.44
+2026-05-07 14:26:19 INFO CAMERA VPN tunnel dropped user=asmith ip=10.0.15.44
+2026-05-07 14:27:37 WARN SECURITY Unauthorized request detected user=rwilson ip=10.0.14.22
+2026-05-07 14:27:51 INFO NETWORK VPN tunnel dropped user=mbrown ip=10.0.15.44
+2026-05-07 14:28:22 WARN BACKUP Database replication lag user=pparker ip=10.0.15.44
+2026-05-07 14:28:53 ERROR CAMERA VPN tunnel dropped user=mbrown ip=192.168.2.44
+2026-05-07 14:30:18 WARN CLASS Snapshot created user=mbrown ip=192.168.5.90
+2026-05-07 14:30:39 ERROR SECURITY Token validation failed user=student22 ip=10.0.14.22
+2026-05-07 14:31:00 ERROR WIFI Printer offline user=jdoe ip=10.0.15.44
+2026-05-07 14:31:26 ERROR PRINT Printer offline user=teacherA ip=192.168.2.44
+2026-05-07 14:32:45 ERROR AUTH Disk usage exceeded threshold user=rwilson ip=10.0.16.88
+2026-05-07 14:33:06 ERROR CAMERA Snapshot created user=jdoe ip=10.0.14.22
+2026-05-07 14:33:20 ERROR DHCP Unauthorized request detected user=pparker ip=10.0.16.88
+2026-05-07 14:33:42 ERROR BACKUP Snapshot created user=mbrown ip=192.168.5.90
+2026-05-07 14:35:02 INFO AUTH Attendance synced user=student22 ip=10.0.16.88
+2026-05-07 14:36:28 INFO BACKUP Snapshot created user=teacherA ip=192.168.5.90
+2026-05-07 14:37:31 INFO BACKUP Failed login attempt user=kmiller ip=10.0.16.88
+2026-05-07 14:38:46 ERROR DHCP Failed login attempt user=kmiller ip=10.0.14.22
+2026-05-07 14:40:11 WARN FILE Device connected user=jdoe ip=10.0.15.44
+2026-05-07 14:41:20 ERROR DB Unauthorized request detected user=teacherA ip=192.168.5.90
+2026-05-07 14:42:42 INFO WIFI Backup completed user=lturner ip=10.0.15.44
+2026-05-07 14:43:10 WARN AUTH Homework uploaded user=pparker ip=10.0.15.44
+2026-05-07 14:43:28 WARN DHCP Motion detected user=lturner ip=10.0.14.22
+2026-05-07 14:44:12 ERROR NETWORK Request completed user=student22 ip=10.0.15.44
+2026-05-07 14:45:31 WARN EMAIL Exam schedule published user=student22 ip=192.168.5.90
+2026-05-07 14:46:11 INFO PRINT Remote connection established user=asmith ip=10.0.14.22
+2026-05-07 14:46:39 ERROR DNS Unauthorized request detected user=jdoe ip=10.0.15.44
+2026-05-07 14:47:51 INFO FILE Homework uploaded user=teacherA ip=10.0.15.44
+2026-05-07 14:49:12 WARN NETWORK Snapshot created user=rwilson ip=192.168.2.44
+2026-05-07 14:50:04 WARN AUTH Exam schedule published user=pparker ip=192.168.2.44
+2026-05-07 14:51:17 ERROR SECURITY Printer offline user=pparker ip=10.0.15.44
+2026-05-07 14:52:31 INFO NETWORK Connection timeout user=admin01 ip=10.0.14.22
+2026-05-07 14:52:52 INFO EMAIL Large file upload detected user=student22 ip=10.0.15.44
+2026-05-07 14:53:54 INFO CAMERA Exam schedule published user=jdoe ip=10.0.15.44
+2026-05-07 14:54:04 WARN DB Schedule updated user=teacherA ip=192.168.2.44
+2026-05-07 14:55:26 ERROR PRINT Guest network enabled user=kmiller ip=192.168.2.44
+2026-05-07 14:56:55 INFO DHCP Schedule updated user=teacherA ip=192.168.2.44
+2026-05-07 14:57:57 WARN EMAIL Large file upload detected user=teacherA ip=192.168.2.44
+2026-05-07 14:58:24 INFO AUTH Database replication lag user=pparker ip=10.0.14.22
+2026-05-07 14:59:43 ERROR DB Database replication lag user=mbrown ip=192.168.2.44

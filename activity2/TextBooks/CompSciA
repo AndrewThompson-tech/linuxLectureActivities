@@ -1,0 +1,71 @@
+https://content.randomhouse.com/assets/9781101920145/pdfs/Practice%20Test%201.pdf
+
+1. Consider the following methods.
+public void trial()
+{
+int a = 10;
+int b = 5;
+doublevalues(a,b);
+System.out.print(b);
+System.out.print(a);
+}
+public void doublevalues(int c, int d)
+{
+c = c * 2;
+d = d * 2;
+System.out.print(c);
+System.out.print(d);
+}
+What is printed as the result of the call trial()?
+(A) 2010
+(B) 2010105
+(C) 2010510
+(D) 20102010
+(E) 20101020
+
+3. Consider the following method.
+public void mystery (int n)
+{
+int k;
+for (k = 0 ; k < n ; k++)
+{
+mystery(k);
+System.out.print (n) ;
+}
+}
+What value is returned by the call mystery(3) ?
+(A) 0123
+(B) 00123
+(C) 0010012
+(D) 00100123
+(E) 001001200100123
+
+5. Consider the following code segment:
+int k;
+int A[];
+A = new int [7];
+for (k = 0; k < A.length; k++)
+{
+A[k] = A.length – k;
+}
+for (k = 0; k < A.length – 1; k++)
+{
+A[k+1] = A[k];
+}
+What values will A contain after the code segment is executed?
+(A) 1 1 2 3 4 5 6
+(B) 1 2 3 4 5 6 7
+(C) 6 6 5 4 3 2 1
+(D) 7 7 6 5 4 3 2
+(E) 7 7 7 7 7 7 7
+
+6. Consider the following code segment:
+PostOffice p[ ]
+p = new PostOffice[10];
+Assuming that the box has been assigned and that it has at least four pieces of mail waiting in it, what is the correct way of
+getting the fourth piece of mail from the 57th box of the tenth post office of p?
+(A) Mail m = p[10].getBox(57).getmail(4);
+(B) Mail m = p[9].getBox(56).getMail (3);
+(C) Mail m = p.getMail(57).getMail (4) [10];
+(D) Mail m = getMail(getBox(p[9], 560, 3);
+(E) Mail m = new Mail(10, 57, 4);

@@ -1,0 +1,53 @@
+2026-05-07 14:13:46 ERROR CAMERA Failed login attempt user=mbrown ip=10.0.15.44
+2026-05-07 14:14:58 WARN EMAIL Request completed user=lturner ip=192.168.5.90
+2026-05-07 14:15:51 ERROR AUTH File deleted user=teacherA ip=192.168.2.44
+2026-05-07 14:16:48 ERROR AUTH Device connected user=rwilson ip=10.0.14.22
+2026-05-07 14:18:10 INFO LMS Request completed user=teacherA ip=192.168.2.44
+2026-05-07 14:18:56 WARN WIFI Backup completed user=admin01 ip=192.168.5.90
+2026-05-07 14:19:48 ERROR PRINT Backup completed user=pparker ip=10.0.14.22
+2026-05-07 14:20:53 WARN PRINT Exam schedule published user=lturner ip=10.0.14.22
+2026-05-07 14:22:12 WARN FILE Homework uploaded user=asmith ip=192.168.2.44
+2026-05-07 14:22:54 ERROR LMS Large file upload detected user=teacherA ip=10.0.14.22
+2026-05-07 14:23:56 INFO CLASS Connection timeout user=admin01 ip=192.168.2.44
+2026-05-07 14:24:45 WARN AUTH Attendance synced user=kmiller ip=10.0.16.88
+2026-05-07 14:24:59 ERROR LMS Large file upload detected user=kmiller ip=10.0.15.44
+2026-05-07 14:26:14 INFO DHCP Assignment graded user=asmith ip=10.0.15.44
+2026-05-07 14:26:48 INFO BACKUP Large file upload detected user=lturner ip=192.168.2.44
+2026-05-07 14:27:01 ERROR NETWORK Large file upload detected user=admin01 ip=10.0.16.88
+2026-05-07 14:27:23 ERROR DB Firewall rule conflict detected user=teacherA ip=192.168.2.44
+2026-05-07 14:28:38 INFO FILE Token validation failed user=student22 ip=10.0.16.88
+2026-05-07 14:29:54 WARN BACKUP Guest network enabled user=kmiller ip=10.0.16.88
+2026-05-07 14:30:41 ERROR LMS Student login successful user=teacherA ip=10.0.15.44
+2026-05-07 14:31:16 INFO NETWORK Student login successful user=lturner ip=10.0.15.44
+2026-05-07 14:32:07 INFO PRINT Remote connection established user=teacherA ip=10.0.16.88
+2026-05-07 14:33:25 INFO WIFI Schedule updated user=admin01 ip=10.0.16.88
+2026-05-07 14:33:59 INFO NETWORK Password expiration warning user=lturner ip=10.0.15.44
+2026-05-07 14:35:12 WARN API Assignment graded user=student22 ip=10.0.15.44
+2026-05-07 14:36:24 ERROR DNS Token validation failed user=rwilson ip=10.0.14.22
+2026-05-07 14:37:01 INFO DNS Motion detected user=kmiller ip=10.0.15.44
+2026-05-07 14:38:21 WARN FILE Student login successful user=lturner ip=10.0.16.88
+2026-05-07 14:39:01 WARN DNS Password expiration warning user=jdoe ip=10.0.15.44
+2026-05-07 14:39:33 WARN DHCP Motion detected user=lturner ip=192.168.5.90
+2026-05-07 14:39:44 WARN NETWORK Schedule updated user=kmiller ip=192.168.2.44
+2026-05-07 14:40:41 ERROR BACKUP Device connected user=asmith ip=10.0.15.44
+2026-05-07 14:41:33 INFO SECURITY Password expiration warning user=mbrown ip=192.168.5.90
+2026-05-07 14:43:02 ERROR BACKUP Large file upload detected user=jdoe ip=10.0.14.22
+2026-05-07 14:43:21 INFO BACKUP Failed login attempt user=pparker ip=10.0.14.22
+2026-05-07 14:44:30 INFO LMS Disk usage exceeded threshold user=pparker ip=10.0.16.88
+2026-05-07 14:44:56 ERROR EMAIL Attendance synced user=lturner ip=192.168.2.44
+2026-05-07 14:46:17 WARN EMAIL Motion detected user=kmiller ip=192.168.2.44
+2026-05-07 14:46:34 ERROR SECURITY Student login successful user=lturner ip=10.0.15.44
+2026-05-07 14:47:47 WARN CLASS Failed login attempt user=pparker ip=10.0.16.88
+2026-05-07 14:48:28 WARN FILE Request completed user=student22 ip=192.168.2.44
+2026-05-07 14:49:21 INFO DB Backup completed user=kmiller ip=10.0.14.22
+2026-05-07 14:49:43 INFO SECURITY Schedule updated user=kmiller ip=10.0.15.44
+2026-05-07 14:50:59 ERROR LMS Device connected user=student22 ip=10.0.16.88
+2026-05-07 14:52:01 INFO EMAIL Assignment graded user=student22 ip=10.0.15.44
+2026-05-07 14:52:23 WARN CLASS Snapshot created user=asmith ip=10.0.15.44
+2026-05-07 14:53:04 INFO SECURITY Remote connection established user=mbrown ip=192.168.2.44
+2026-05-07 14:53:29 WARN EMAIL Assignment graded user=admin01 ip=10.0.14.22
+2026-05-07 14:54:32 INFO CLASS Backup completed user=rwilson ip=192.168.2.44
+2026-05-07 14:55:55 ERROR NETWORK Request completed user=admin01 ip=10.0.14.22
+2026-05-07 14:56:09 ERROR WIFI Firewall rule conflict detected user=lturner ip=192.168.5.90
+2026-05-07 14:56:42 ERROR CAMERA Printer offline user=lturner ip=192.168.5.90
+2026-05-07 14:57:31 ERROR WIFI Device connected user=mbrown ip=10.0.16.88

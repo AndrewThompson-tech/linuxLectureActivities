@@ -1,0 +1,53 @@
+2026-05-07 14:13:46 WARN CAMERA Guest network enabled user=pparker ip=10.0.14.22
+2026-05-07 14:15:10 INFO EMAIL Remote connection established user=lturner ip=10.0.16.88
+2026-05-07 14:15:31 INFO WIFI Attendance synced user=lturner ip=192.168.5.90
+2026-05-07 14:17:01 INFO CAMERA Printer offline user=teacherA ip=10.0.16.88
+2026-05-07 14:18:17 ERROR SECURITY Printer offline user=asmith ip=192.168.5.90
+2026-05-07 14:19:02 INFO EMAIL Password expiration warning user=lturner ip=10.0.15.44
+2026-05-07 14:19:38 ERROR CLASS Schedule updated user=admin01 ip=192.168.2.44
+2026-05-07 14:20:08 WARN API Failed login attempt user=lturner ip=192.168.2.44
+2026-05-07 14:20:29 WARN WIFI Motion detected user=admin01 ip=192.168.2.44
+2026-05-07 14:21:22 ERROR DB Assignment graded user=jdoe ip=192.168.2.44
+2026-05-07 14:21:48 WARN NETWORK Connection timeout user=jdoe ip=10.0.16.88
+2026-05-07 14:22:08 ERROR DNS Token validation failed user=jdoe ip=192.168.2.44
+2026-05-07 14:23:33 INFO DB Large file upload detected user=student22 ip=192.168.5.90
+2026-05-07 14:24:17 ERROR EMAIL Password expiration warning user=rwilson ip=10.0.14.22
+2026-05-07 14:24:56 INFO BACKUP Snapshot created user=teacherA ip=192.168.2.44
+2026-05-07 14:25:20 INFO CLASS Remote connection established user=kmiller ip=192.168.2.44
+2026-05-07 14:26:31 WARN NETWORK VPN tunnel dropped user=admin01 ip=10.0.15.44
+2026-05-07 14:27:33 WARN AUTH Printer offline user=lturner ip=10.0.16.88
+2026-05-07 14:28:02 ERROR DHCP Motion detected user=mbrown ip=192.168.2.44
+2026-05-07 14:28:30 ERROR AUTH Firewall rule conflict detected user=teacherA ip=192.168.2.44
+2026-05-07 14:28:49 WARN LMS Database replication lag user=admin01 ip=192.168.5.90
+2026-05-07 14:29:52 INFO NETWORK Attendance synced user=pparker ip=10.0.16.88
+2026-05-07 14:30:42 WARN NETWORK Device connected user=teacherA ip=10.0.16.88
+2026-05-07 14:32:10 ERROR LMS Schedule updated user=mbrown ip=192.168.2.44
+2026-05-07 14:33:35 INFO CAMERA Backup completed user=mbrown ip=192.168.2.44
+2026-05-07 14:34:37 WARN LMS Homework uploaded user=lturner ip=10.0.16.88
+2026-05-07 14:35:58 WARN WIFI Request completed user=admin01 ip=10.0.15.44
+2026-05-07 14:37:22 ERROR DHCP Attendance synced user=kmiller ip=10.0.14.22
+2026-05-07 14:37:41 ERROR CLASS Schedule updated user=mbrown ip=192.168.2.44
+2026-05-07 14:39:03 INFO BACKUP Attendance synced user=pparker ip=10.0.14.22
+2026-05-07 14:39:41 ERROR DHCP Motion detected user=jdoe ip=192.168.5.90
+2026-05-07 14:41:06 ERROR BACKUP Firewall rule conflict detected user=kmiller ip=192.168.2.44
+2026-05-07 14:42:09 INFO AUTH Homework uploaded user=kmiller ip=10.0.15.44
+2026-05-07 14:43:31 ERROR WIFI Connection timeout user=student22 ip=192.168.5.90
+2026-05-07 14:44:39 INFO EMAIL Firewall rule conflict detected user=admin01 ip=10.0.16.88
+2026-05-07 14:45:26 WARN CLASS Request completed user=asmith ip=10.0.16.88
+2026-05-07 14:46:21 ERROR LMS Unauthorized request detected user=teacherA ip=192.168.5.90
+2026-05-07 14:46:47 ERROR CLASS Remote connection established user=teacherA ip=192.168.2.44
+2026-05-07 14:47:01 INFO EMAIL VPN tunnel dropped user=jdoe ip=192.168.2.44
+2026-05-07 14:48:17 ERROR LMS Device connected user=kmiller ip=10.0.15.44
+2026-05-07 14:49:28 INFO SECURITY Assignment graded user=asmith ip=10.0.14.22
+2026-05-07 14:50:48 INFO BACKUP Database replication lag user=kmiller ip=192.168.2.44
+2026-05-07 14:51:18 WARN FILE Database replication lag user=jdoe ip=10.0.16.88
+2026-05-07 14:52:14 INFO EMAIL Snapshot created user=rwilson ip=192.168.5.90
+2026-05-07 14:53:15 WARN BACKUP Database replication lag user=rwilson ip=192.168.5.90
+2026-05-07 14:53:31 WARN FILE Remote connection established user=admin01 ip=10.0.14.22
+2026-05-07 14:54:27 INFO PRINT File deleted user=mbrown ip=192.168.5.90
+2026-05-07 14:54:42 ERROR FILE Database replication lag user=asmith ip=10.0.16.88
+2026-05-07 14:55:35 ERROR CLASS Request completed user=lturner ip=10.0.14.22
+2026-05-07 14:56:53 ERROR DNS Backup completed user=teacherA ip=10.0.14.22
+2026-05-07 14:57:23 INFO DNS Password expiration warning user=kmiller ip=10.0.15.44
+2026-05-07 14:57:50 WARN LMS Unauthorized request detected user=kmiller ip=192.168.5.90
+2026-05-07 14:59:05 INFO API Assignment graded user=jdoe ip=10.0.15.44

@@ -1,0 +1,53 @@
+2026-05-07 14:13:46 INFO DHCP Password expiration warning user=mbrown ip=192.168.5.90
+2026-05-07 14:14:49 ERROR LMS Assignment graded user=asmith ip=192.168.5.90
+2026-05-07 14:16:13 ERROR LMS Guest network enabled user=teacherA ip=192.168.5.90
+2026-05-07 14:17:39 INFO LMS Database replication lag user=asmith ip=192.168.2.44
+2026-05-07 14:18:17 ERROR WIFI Exam schedule published user=admin01 ip=10.0.14.22
+2026-05-07 14:18:52 INFO NETWORK Device connected user=jdoe ip=192.168.5.90
+2026-05-07 14:20:19 WARN DHCP Token validation failed user=student22 ip=192.168.5.90
+2026-05-07 14:21:22 ERROR CAMERA Token validation failed user=teacherA ip=10.0.14.22
+2026-05-07 14:22:48 ERROR AUTH Connection timeout user=mbrown ip=192.168.5.90
+2026-05-07 14:23:10 INFO DHCP Snapshot created user=jdoe ip=10.0.15.44
+2026-05-07 14:23:45 WARN FILE Disk usage exceeded threshold user=admin01 ip=192.168.5.90
+2026-05-07 14:25:09 INFO API Disk usage exceeded threshold user=admin01 ip=10.0.14.22
+2026-05-07 14:25:50 ERROR CAMERA File deleted user=admin01 ip=10.0.16.88
+2026-05-07 14:26:31 INFO API Student login successful user=lturner ip=10.0.15.44
+2026-05-07 14:27:27 WARN AUTH Password expiration warning user=rwilson ip=192.168.2.44
+2026-05-07 14:28:16 INFO CAMERA Large file upload detected user=mbrown ip=10.0.16.88
+2026-05-07 14:28:51 INFO WIFI Unauthorized request detected user=student22 ip=10.0.15.44
+2026-05-07 14:30:20 WARN EMAIL Request completed user=lturner ip=10.0.14.22
+2026-05-07 14:31:31 WARN CLASS Unauthorized request detected user=teacherA ip=192.168.2.44
+2026-05-07 14:32:10 INFO AUTH Password expiration warning user=rwilson ip=10.0.15.44
+2026-05-07 14:32:56 ERROR CAMERA Printer offline user=student22 ip=192.168.5.90
+2026-05-07 14:33:21 INFO PRINT Exam schedule published user=admin01 ip=10.0.16.88
+2026-05-07 14:34:49 INFO DHCP Guest network enabled user=teacherA ip=10.0.16.88
+2026-05-07 14:35:14 WARN EMAIL Firewall rule conflict detected user=asmith ip=10.0.15.44
+2026-05-07 14:36:01 INFO BACKUP VPN tunnel dropped user=kmiller ip=10.0.15.44
+2026-05-07 14:36:48 WARN FILE Assignment graded user=admin01 ip=192.168.2.44
+2026-05-07 14:38:02 WARN AUTH Device connected user=kmiller ip=192.168.5.90
+2026-05-07 14:39:16 INFO BACKUP Failed login attempt user=pparker ip=192.168.5.90
+2026-05-07 14:40:11 INFO LMS Password expiration warning user=rwilson ip=10.0.15.44
+2026-05-07 14:41:37 WARN CLASS Remote connection established user=mbrown ip=10.0.14.22
+2026-05-07 14:42:52 ERROR DNS Homework uploaded user=asmith ip=10.0.15.44
+2026-05-07 14:43:54 ERROR CAMERA Motion detected user=admin01 ip=10.0.14.22
+2026-05-07 14:44:04 ERROR LMS Password expiration warning user=student22 ip=10.0.14.22
+2026-05-07 14:45:17 INFO AUTH Request completed user=admin01 ip=10.0.14.22
+2026-05-07 14:46:37 WARN EMAIL Homework uploaded user=rwilson ip=10.0.15.44
+2026-05-07 14:47:22 INFO NETWORK Token validation failed user=mbrown ip=192.168.5.90
+2026-05-07 14:47:36 ERROR CAMERA Unauthorized request detected user=asmith ip=10.0.14.22
+2026-05-07 14:47:52 WARN API Guest network enabled user=jdoe ip=192.168.2.44
+2026-05-07 14:48:15 ERROR DB Password expiration warning user=lturner ip=10.0.16.88
+2026-05-07 14:49:24 WARN DNS Request completed user=kmiller ip=192.168.5.90
+2026-05-07 14:49:34 INFO CAMERA Guest network enabled user=pparker ip=10.0.16.88
+2026-05-07 14:50:54 INFO CAMERA File deleted user=lturner ip=192.168.2.44
+2026-05-07 14:51:18 WARN FILE Exam schedule published user=pparker ip=10.0.14.22
+2026-05-07 14:51:28 ERROR API Student login successful user=kmiller ip=10.0.14.22
+2026-05-07 14:51:55 WARN DNS Connection timeout user=kmiller ip=192.168.5.90
+2026-05-07 14:52:37 WARN FILE Assignment graded user=jdoe ip=192.168.5.90
+2026-05-07 14:52:59 INFO PRINT Unauthorized request detected user=pparker ip=10.0.14.22
+2026-05-07 14:53:57 INFO EMAIL Exam schedule published user=kmiller ip=10.0.14.22
+2026-05-07 14:55:03 WARN AUTH Schedule updated user=lturner ip=10.0.14.22
+2026-05-07 14:56:15 ERROR CLASS Snapshot created user=student22 ip=10.0.15.44
+2026-05-07 14:57:05 INFO PRINT Failed login attempt user=pparker ip=10.0.14.22
+2026-05-07 14:58:02 INFO FILE Firewall rule conflict detected user=mbrown ip=10.0.14.22
+2026-05-07 14:58:31 INFO CLASS VPN tunnel dropped user=kmiller ip=10.0.15.44

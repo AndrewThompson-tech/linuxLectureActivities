@@ -1,0 +1,53 @@
+2026-05-07 14:13:46 WARN DB Large file upload detected user=teacherA ip=10.0.15.44
+2026-05-07 14:14:15 INFO EMAIL Failed login attempt user=kmiller ip=10.0.16.88
+2026-05-07 14:14:30 WARN SECURITY Password expiration warning user=rwilson ip=192.168.2.44
+2026-05-07 14:15:57 ERROR BACKUP File deleted user=lturner ip=10.0.15.44
+2026-05-07 14:16:33 INFO PRINT Large file upload detected user=pparker ip=10.0.16.88
+2026-05-07 14:17:54 WARN DHCP Database replication lag user=lturner ip=10.0.16.88
+2026-05-07 14:18:09 ERROR DB Student login successful user=jdoe ip=10.0.14.22
+2026-05-07 14:19:33 INFO CLASS Large file upload detected user=mbrown ip=10.0.16.88
+2026-05-07 14:21:02 ERROR API Large file upload detected user=pparker ip=192.168.2.44
+2026-05-07 14:22:29 INFO CLASS Token validation failed user=teacherA ip=10.0.15.44
+2026-05-07 14:23:53 ERROR CAMERA Password expiration warning user=admin01 ip=10.0.15.44
+2026-05-07 14:25:13 INFO SECURITY Backup completed user=pparker ip=192.168.2.44
+2026-05-07 14:26:00 WARN DNS Printer offline user=pparker ip=192.168.2.44
+2026-05-07 14:26:23 ERROR DHCP Homework uploaded user=kmiller ip=10.0.16.88
+2026-05-07 14:26:39 INFO EMAIL Failed login attempt user=pparker ip=10.0.16.88
+2026-05-07 14:26:56 WARN LMS Database replication lag user=student22 ip=10.0.14.22
+2026-05-07 14:27:31 WARN SECURITY Printer offline user=teacherA ip=10.0.16.88
+2026-05-07 14:27:50 ERROR NETWORK Printer offline user=lturner ip=192.168.2.44
+2026-05-07 14:28:21 WARN DNS File deleted user=pparker ip=192.168.5.90
+2026-05-07 14:28:54 INFO NETWORK Exam schedule published user=teacherA ip=10.0.16.88
+2026-05-07 14:30:22 WARN API Remote connection established user=asmith ip=10.0.14.22
+2026-05-07 14:31:12 ERROR LMS Failed login attempt user=student22 ip=10.0.14.22
+2026-05-07 14:32:20 INFO WIFI Printer offline user=asmith ip=10.0.15.44
+2026-05-07 14:33:03 ERROR LMS Motion detected user=teacherA ip=192.168.2.44
+2026-05-07 14:33:50 INFO FILE Database replication lag user=student22 ip=10.0.15.44
+2026-05-07 14:34:51 INFO PRINT Attendance synced user=student22 ip=10.0.14.22
+2026-05-07 14:36:21 WARN CAMERA Large file upload detected user=lturner ip=10.0.14.22
+2026-05-07 14:36:33 WARN DB Unauthorized request detected user=kmiller ip=192.168.5.90
+2026-05-07 14:37:20 WARN SECURITY Assignment graded user=student22 ip=10.0.16.88
+2026-05-07 14:38:13 INFO LMS Database replication lag user=student22 ip=192.168.2.44
+2026-05-07 14:38:45 INFO FILE File deleted user=student22 ip=192.168.5.90
+2026-05-07 14:40:01 INFO WIFI Schedule updated user=asmith ip=10.0.15.44
+2026-05-07 14:41:14 WARN NETWORK Request completed user=jdoe ip=10.0.16.88
+2026-05-07 14:42:40 INFO LMS Failed login attempt user=jdoe ip=10.0.16.88
+2026-05-07 14:43:17 WARN WIFI Disk usage exceeded threshold user=mbrown ip=10.0.16.88
+2026-05-07 14:44:36 ERROR DHCP Device connected user=teacherA ip=10.0.16.88
+2026-05-07 14:44:58 ERROR DB Large file upload detected user=asmith ip=10.0.14.22
+2026-05-07 14:46:20 WARN LMS Large file upload detected user=kmiller ip=192.168.5.90
+2026-05-07 14:46:47 INFO NETWORK Failed login attempt user=mbrown ip=192.168.2.44
+2026-05-07 14:47:29 ERROR CLASS Guest network enabled user=mbrown ip=192.168.5.90
+2026-05-07 14:47:58 WARN DHCP Token validation failed user=pparker ip=10.0.14.22
+2026-05-07 14:49:11 ERROR CLASS Student login successful user=lturner ip=10.0.16.88
+2026-05-07 14:50:41 INFO SECURITY Failed login attempt user=admin01 ip=10.0.14.22
+2026-05-07 14:50:59 WARN AUTH Password expiration warning user=admin01 ip=10.0.16.88
+2026-05-07 14:51:44 WARN CAMERA Failed login attempt user=kmiller ip=192.168.5.90
+2026-05-07 14:51:54 INFO NETWORK Device connected user=lturner ip=192.168.2.44
+2026-05-07 14:52:07 WARN WIFI Connection timeout user=lturner ip=192.168.2.44
+2026-05-07 14:53:13 WARN CLASS Student login successful user=jdoe ip=10.0.15.44
+2026-05-07 14:54:02 WARN PRINT Token validation failed user=lturner ip=192.168.5.90
+2026-05-07 14:55:31 ERROR SECURITY Assignment graded user=teacherA ip=192.168.5.90
+2026-05-07 14:56:02 INFO DNS Firewall rule conflict detected user=jdoe ip=10.0.15.44
+2026-05-07 14:56:39 WARN WIFI File deleted user=student22 ip=10.0.15.44
+2026-05-07 14:57:59 WARN CAMERA VPN tunnel dropped user=kmiller ip=10.0.16.88

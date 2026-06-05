@@ -1,0 +1,53 @@
+2026-05-07 14:13:46 ERROR CAMERA File deleted user=asmith ip=10.0.15.44
+2026-05-07 14:15:04 INFO PRINT Device connected user=lturner ip=10.0.16.88
+2026-05-07 14:16:25 INFO AUTH Device connected user=mbrown ip=192.168.5.90
+2026-05-07 14:17:52 ERROR FILE Large file upload detected user=pparker ip=10.0.16.88
+2026-05-07 14:19:08 WARN CLASS Guest network enabled user=rwilson ip=10.0.16.88
+2026-05-07 14:20:27 INFO DB Snapshot created user=teacherA ip=10.0.15.44
+2026-05-07 14:21:23 WARN NETWORK Token validation failed user=pparker ip=10.0.16.88
+2026-05-07 14:21:33 WARN LMS Motion detected user=pparker ip=10.0.15.44
+2026-05-07 14:22:56 WARN CLASS Device connected user=kmiller ip=10.0.15.44
+2026-05-07 14:23:57 INFO LMS Disk usage exceeded threshold user=jdoe ip=192.168.2.44
+2026-05-07 14:25:20 ERROR NETWORK Snapshot created user=teacherA ip=10.0.16.88
+2026-05-07 14:26:27 ERROR BACKUP Large file upload detected user=student22 ip=192.168.2.44
+2026-05-07 14:27:03 WARN PRINT Request completed user=student22 ip=192.168.2.44
+2026-05-07 14:27:53 WARN NETWORK Connection timeout user=admin01 ip=192.168.2.44
+2026-05-07 14:28:42 INFO PRINT Password expiration warning user=rwilson ip=10.0.16.88
+2026-05-07 14:29:08 ERROR WIFI Student login successful user=mbrown ip=10.0.14.22
+2026-05-07 14:29:26 WARN DNS Firewall rule conflict detected user=admin01 ip=192.168.2.44
+2026-05-07 14:30:49 INFO DB Remote connection established user=lturner ip=10.0.14.22
+2026-05-07 14:31:44 ERROR PRINT Backup completed user=asmith ip=10.0.16.88
+2026-05-07 14:31:56 ERROR FILE Exam schedule published user=kmiller ip=10.0.16.88
+2026-05-07 14:32:49 WARN API Device connected user=asmith ip=10.0.14.22
+2026-05-07 14:33:58 WARN DNS Firewall rule conflict detected user=student22 ip=10.0.16.88
+2026-05-07 14:34:47 WARN LMS Assignment graded user=asmith ip=192.168.2.44
+2026-05-07 14:35:53 WARN DB Schedule updated user=rwilson ip=192.168.2.44
+2026-05-07 14:36:06 INFO BACKUP Firewall rule conflict detected user=rwilson ip=10.0.15.44
+2026-05-07 14:36:39 WARN PRINT Printer offline user=lturner ip=10.0.16.88
+2026-05-07 14:38:03 INFO DHCP Request completed user=admin01 ip=192.168.2.44
+2026-05-07 14:38:37 INFO FILE Failed login attempt user=rwilson ip=192.168.5.90
+2026-05-07 14:39:28 INFO SECURITY Unauthorized request detected user=asmith ip=10.0.14.22
+2026-05-07 14:40:28 INFO NETWORK Disk usage exceeded threshold user=mbrown ip=192.168.2.44
+2026-05-07 14:41:44 INFO DHCP Remote connection established user=lturner ip=10.0.16.88
+2026-05-07 14:42:59 INFO CAMERA Exam schedule published user=jdoe ip=192.168.2.44
+2026-05-07 14:44:21 WARN DHCP Request completed user=admin01 ip=192.168.2.44
+2026-05-07 14:45:44 ERROR SECURITY Homework uploaded user=teacherA ip=10.0.15.44
+2026-05-07 14:46:09 INFO LMS Token validation failed user=asmith ip=192.168.5.90
+2026-05-07 14:47:00 WARN NETWORK Homework uploaded user=lturner ip=192.168.5.90
+2026-05-07 14:47:18 INFO BACKUP Request completed user=mbrown ip=10.0.14.22
+2026-05-07 14:48:33 WARN EMAIL Snapshot created user=student22 ip=10.0.14.22
+2026-05-07 14:49:55 INFO PRINT Disk usage exceeded threshold user=student22 ip=10.0.14.22
+2026-05-07 14:50:22 ERROR NETWORK Failed login attempt user=jdoe ip=10.0.16.88
+2026-05-07 14:51:40 ERROR DB Token validation failed user=pparker ip=192.168.5.90
+2026-05-07 14:53:03 ERROR DNS Connection timeout user=jdoe ip=10.0.14.22
+2026-05-07 14:54:07 INFO FILE File deleted user=teacherA ip=192.168.5.90
+2026-05-07 14:55:32 ERROR AUTH Homework uploaded user=teacherA ip=192.168.2.44
+2026-05-07 14:56:11 INFO BACKUP Firewall rule conflict detected user=rwilson ip=192.168.2.44
+2026-05-07 14:56:34 ERROR SECURITY Database replication lag user=asmith ip=10.0.16.88
+2026-05-07 14:56:55 ERROR LMS Assignment graded user=student22 ip=192.168.5.90
+2026-05-07 14:58:03 WARN FILE Exam schedule published user=mbrown ip=10.0.14.22
+2026-05-07 14:58:58 WARN LMS Backup completed user=student22 ip=10.0.14.22
+2026-05-07 14:59:36 WARN AUTH Request completed user=mbrown ip=10.0.14.22
+2026-05-07 14:59:48 ERROR SECURITY Schedule updated user=asmith ip=10.0.15.44
+2026-05-07 15:00:32 INFO AUTH VPN tunnel dropped user=teacherA ip=192.168.2.44
+2026-05-07 15:01:09 INFO API Request completed user=jdoe ip=192.168.2.44

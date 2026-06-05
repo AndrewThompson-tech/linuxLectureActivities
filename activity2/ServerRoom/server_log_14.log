@@ -1,0 +1,53 @@
+2026-05-07 14:13:46 INFO FILE Student login successful user=kmiller ip=192.168.5.90
+2026-05-07 14:15:12 ERROR PRINT Motion detected user=rwilson ip=10.0.14.22
+2026-05-07 14:15:27 ERROR FILE Firewall rule conflict detected user=asmith ip=10.0.16.88
+2026-05-07 14:16:41 INFO EMAIL File deleted user=jdoe ip=192.168.2.44
+2026-05-07 14:17:58 ERROR DHCP Printer offline user=asmith ip=192.168.2.44
+2026-05-07 14:18:12 INFO CAMERA Exam schedule published user=student22 ip=192.168.5.90
+2026-05-07 14:19:30 INFO NETWORK Password expiration warning user=asmith ip=10.0.15.44
+2026-05-07 14:20:24 ERROR API Request completed user=mbrown ip=10.0.16.88
+2026-05-07 14:21:04 WARN PRINT Remote connection established user=pparker ip=10.0.16.88
+2026-05-07 14:21:35 WARN NETWORK Homework uploaded user=pparker ip=10.0.14.22
+2026-05-07 14:22:43 ERROR CLASS Database replication lag user=kmiller ip=192.168.5.90
+2026-05-07 14:23:50 INFO FILE Firewall rule conflict detected user=lturner ip=10.0.14.22
+2026-05-07 14:24:00 INFO BACKUP Guest network enabled user=admin01 ip=192.168.5.90
+2026-05-07 14:24:33 ERROR NETWORK File deleted user=mbrown ip=192.168.2.44
+2026-05-07 14:25:33 WARN DHCP Device connected user=jdoe ip=192.168.2.44
+2026-05-07 14:25:55 INFO FILE Password expiration warning user=mbrown ip=192.168.5.90
+2026-05-07 14:26:21 WARN AUTH Large file upload detected user=kmiller ip=192.168.2.44
+2026-05-07 14:27:17 ERROR DNS Backup completed user=mbrown ip=192.168.5.90
+2026-05-07 14:27:53 INFO EMAIL Database replication lag user=kmiller ip=10.0.16.88
+2026-05-07 14:28:20 INFO NETWORK Remote connection established user=rwilson ip=10.0.16.88
+2026-05-07 14:29:04 INFO CAMERA Printer offline user=lturner ip=192.168.2.44
+2026-05-07 14:29:20 WARN DNS Student login successful user=pparker ip=10.0.14.22
+2026-05-07 14:30:42 ERROR CAMERA Password expiration warning user=asmith ip=10.0.16.88
+2026-05-07 14:31:22 ERROR CAMERA Request completed user=kmiller ip=10.0.15.44
+2026-05-07 14:32:50 ERROR BACKUP Student login successful user=lturner ip=192.168.5.90
+2026-05-07 14:33:31 INFO NETWORK Printer offline user=asmith ip=10.0.14.22
+2026-05-07 14:33:57 WARN SECURITY Token validation failed user=admin01 ip=10.0.16.88
+2026-05-07 14:35:05 ERROR FILE Device connected user=admin01 ip=192.168.2.44
+2026-05-07 14:36:07 INFO API Large file upload detected user=kmiller ip=10.0.14.22
+2026-05-07 14:37:22 INFO CAMERA Token validation failed user=mbrown ip=10.0.16.88
+2026-05-07 14:37:42 INFO CLASS VPN tunnel dropped user=asmith ip=10.0.16.88
+2026-05-07 14:38:15 ERROR EMAIL Schedule updated user=teacherA ip=10.0.16.88
+2026-05-07 14:39:37 INFO PRINT Unauthorized request detected user=student22 ip=10.0.15.44
+2026-05-07 14:40:34 ERROR DNS Request completed user=lturner ip=10.0.16.88
+2026-05-07 14:40:57 ERROR CAMERA Printer offline user=kmiller ip=10.0.16.88
+2026-05-07 14:42:01 WARN DNS Large file upload detected user=kmiller ip=10.0.15.44
+2026-05-07 14:43:24 WARN API Device connected user=lturner ip=10.0.16.88
+2026-05-07 14:44:46 ERROR CAMERA VPN tunnel dropped user=admin01 ip=192.168.2.44
+2026-05-07 14:46:06 WARN PRINT Snapshot created user=rwilson ip=10.0.15.44
+2026-05-07 14:47:06 INFO NETWORK Printer offline user=mbrown ip=192.168.2.44
+2026-05-07 14:48:00 INFO DHCP Backup completed user=student22 ip=10.0.14.22
+2026-05-07 14:48:38 ERROR FILE Firewall rule conflict detected user=mbrown ip=10.0.15.44
+2026-05-07 14:49:58 WARN DB Schedule updated user=kmiller ip=192.168.5.90
+2026-05-07 14:50:55 ERROR DHCP Password expiration warning user=lturner ip=192.168.2.44
+2026-05-07 14:51:23 WARN API Snapshot created user=asmith ip=10.0.15.44
+2026-05-07 14:51:54 WARN EMAIL Token validation failed user=rwilson ip=10.0.16.88
+2026-05-07 14:52:51 WARN FILE Student login successful user=admin01 ip=10.0.16.88
+2026-05-07 14:53:35 WARN DB Firewall rule conflict detected user=mbrown ip=192.168.5.90
+2026-05-07 14:55:05 WARN FILE Device connected user=mbrown ip=10.0.16.88
+2026-05-07 14:55:25 INFO BACKUP Assignment graded user=lturner ip=192.168.5.90
+2026-05-07 14:55:49 ERROR SECURITY Exam schedule published user=kmiller ip=192.168.5.90
+2026-05-07 14:56:41 WARN LMS Firewall rule conflict detected user=lturner ip=192.168.5.90
+2026-05-07 14:57:31 WARN EMAIL Motion detected user=admin01 ip=10.0.14.22

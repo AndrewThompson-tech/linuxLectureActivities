@@ -1,0 +1,53 @@
+2026-05-07 14:13:46 WARN SECURITY Printer offline user=asmith ip=10.0.16.88
+2026-05-07 14:14:38 INFO BACKUP File deleted user=kmiller ip=10.0.16.88
+2026-05-07 14:15:53 WARN API Student login successful user=student22 ip=10.0.16.88
+2026-05-07 14:16:29 ERROR CLASS Request completed user=student22 ip=10.0.14.22
+2026-05-07 14:17:31 ERROR FILE Homework uploaded user=teacherA ip=192.168.5.90
+2026-05-07 14:18:08 INFO CLASS Remote connection established user=pparker ip=192.168.2.44
+2026-05-07 14:19:08 ERROR NETWORK Device connected user=asmith ip=10.0.14.22
+2026-05-07 14:19:21 INFO CLASS Schedule updated user=mbrown ip=10.0.16.88
+2026-05-07 14:20:25 WARN NETWORK Password expiration warning user=asmith ip=10.0.14.22
+2026-05-07 14:21:02 INFO PRINT Failed login attempt user=kmiller ip=10.0.15.44
+2026-05-07 14:21:22 WARN EMAIL Request completed user=teacherA ip=10.0.15.44
+2026-05-07 14:22:30 INFO PRINT Assignment graded user=lturner ip=192.168.5.90
+2026-05-07 14:23:52 ERROR BACKUP Attendance synced user=rwilson ip=10.0.16.88
+2026-05-07 14:24:05 WARN DB Database replication lag user=kmiller ip=10.0.14.22
+2026-05-07 14:24:53 WARN DHCP Request completed user=teacherA ip=10.0.15.44
+2026-05-07 14:25:53 INFO PRINT File deleted user=teacherA ip=192.168.5.90
+2026-05-07 14:26:56 ERROR DB Device connected user=student22 ip=192.168.5.90
+2026-05-07 14:27:27 ERROR BACKUP Connection timeout user=teacherA ip=192.168.2.44
+2026-05-07 14:28:34 WARN AUTH Request completed user=mbrown ip=192.168.2.44
+2026-05-07 14:29:23 ERROR API Remote connection established user=pparker ip=192.168.5.90
+2026-05-07 14:30:30 INFO WIFI Homework uploaded user=pparker ip=10.0.14.22
+2026-05-07 14:30:51 ERROR SECURITY Snapshot created user=mbrown ip=10.0.14.22
+2026-05-07 14:31:05 INFO AUTH Remote connection established user=student22 ip=192.168.5.90
+2026-05-07 14:32:08 WARN NETWORK Guest network enabled user=teacherA ip=10.0.14.22
+2026-05-07 14:32:25 INFO BACKUP Large file upload detected user=lturner ip=192.168.2.44
+2026-05-07 14:33:15 ERROR API Guest network enabled user=teacherA ip=10.0.16.88
+2026-05-07 14:33:58 INFO API Connection timeout user=kmiller ip=192.168.2.44
+2026-05-07 14:35:23 WARN PRINT Unauthorized request detected user=pparker ip=192.168.2.44
+2026-05-07 14:35:54 ERROR NETWORK Snapshot created user=jdoe ip=10.0.16.88
+2026-05-07 14:37:23 INFO API Device connected user=lturner ip=10.0.15.44
+2026-05-07 14:37:41 INFO WIFI Device connected user=rwilson ip=192.168.5.90
+2026-05-07 14:38:48 INFO BACKUP Remote connection established user=asmith ip=192.168.2.44
+2026-05-07 14:39:04 INFO LMS Student login successful user=kmiller ip=10.0.16.88
+2026-05-07 14:40:19 ERROR NETWORK Database replication lag user=rwilson ip=192.168.2.44
+2026-05-07 14:41:12 WARN CAMERA Database replication lag user=student22 ip=192.168.2.44
+2026-05-07 14:41:41 INFO WIFI VPN tunnel dropped user=rwilson ip=192.168.5.90
+2026-05-07 14:42:43 ERROR SECURITY Device connected user=jdoe ip=192.168.5.90
+2026-05-07 14:43:14 INFO AUTH Database replication lag user=mbrown ip=192.168.2.44
+2026-05-07 14:43:46 INFO PRINT Failed login attempt user=student22 ip=192.168.5.90
+2026-05-07 14:44:41 ERROR FILE Homework uploaded user=kmiller ip=10.0.15.44
+2026-05-07 14:45:14 INFO CLASS File deleted user=teacherA ip=10.0.15.44
+2026-05-07 14:45:50 WARN PRINT Snapshot created user=student22 ip=10.0.15.44
+2026-05-07 14:47:06 ERROR DNS Backup completed user=admin01 ip=192.168.5.90
+2026-05-07 14:47:52 WARN DHCP Large file upload detected user=jdoe ip=10.0.16.88
+2026-05-07 14:48:36 WARN PRINT Failed login attempt user=teacherA ip=10.0.16.88
+2026-05-07 14:49:42 WARN CAMERA Assignment graded user=student22 ip=192.168.2.44
+2026-05-07 14:50:28 WARN WIFI Database replication lag user=teacherA ip=10.0.14.22
+2026-05-07 14:51:42 INFO DB Backup completed user=teacherA ip=192.168.5.90
+2026-05-07 14:52:31 WARN DNS Motion detected user=teacherA ip=192.168.5.90
+2026-05-07 14:52:51 ERROR DNS Disk usage exceeded threshold user=pparker ip=10.0.16.88
+2026-05-07 14:53:45 INFO NETWORK Backup completed user=lturner ip=192.168.5.90
+2026-05-07 14:54:01 ERROR LMS Unauthorized request detected user=asmith ip=10.0.16.88
+2026-05-07 14:55:03 ERROR LMS Connection timeout user=pparker ip=10.0.16.88

@@ -1,0 +1,53 @@
+2026-05-07 14:13:46 ERROR DB Snapshot created user=teacherA ip=10.0.16.88
+2026-05-07 14:15:00 WARN API Large file upload detected user=mbrown ip=192.168.2.44
+2026-05-07 14:15:54 INFO DHCP Device connected user=mbrown ip=192.168.5.90
+2026-05-07 14:16:09 WARN NETWORK File deleted user=teacherA ip=192.168.2.44
+2026-05-07 14:17:18 ERROR FILE Unauthorized request detected user=pparker ip=192.168.5.90
+2026-05-07 14:18:11 WARN LMS Token validation failed user=asmith ip=10.0.15.44
+2026-05-07 14:18:42 WARN SECURITY Unauthorized request detected user=jdoe ip=10.0.16.88
+2026-05-07 14:19:28 ERROR DHCP Snapshot created user=kmiller ip=192.168.5.90
+2026-05-07 14:20:31 INFO DHCP File deleted user=admin01 ip=10.0.14.22
+2026-05-07 14:21:06 ERROR DHCP Exam schedule published user=kmiller ip=192.168.5.90
+2026-05-07 14:21:17 WARN DNS Student login successful user=mbrown ip=10.0.14.22
+2026-05-07 14:22:42 INFO DB Backup completed user=asmith ip=10.0.14.22
+2026-05-07 14:22:57 ERROR CLASS Disk usage exceeded threshold user=mbrown ip=10.0.16.88
+2026-05-07 14:24:05 WARN LMS Guest network enabled user=admin01 ip=10.0.16.88
+2026-05-07 14:25:06 ERROR API Homework uploaded user=admin01 ip=192.168.5.90
+2026-05-07 14:26:34 ERROR LMS Exam schedule published user=teacherA ip=10.0.14.22
+2026-05-07 14:27:10 INFO WIFI Guest network enabled user=admin01 ip=192.168.5.90
+2026-05-07 14:28:03 INFO LMS Homework uploaded user=lturner ip=10.0.15.44
+2026-05-07 14:28:14 INFO API Guest network enabled user=rwilson ip=10.0.15.44
+2026-05-07 14:28:50 ERROR NETWORK Remote connection established user=asmith ip=10.0.14.22
+2026-05-07 14:29:10 WARN DHCP Guest network enabled user=asmith ip=10.0.15.44
+2026-05-07 14:30:35 ERROR FILE Assignment graded user=admin01 ip=10.0.15.44
+2026-05-07 14:31:51 ERROR FILE Request completed user=lturner ip=192.168.2.44
+2026-05-07 14:32:04 WARN WIFI Unauthorized request detected user=jdoe ip=10.0.15.44
+2026-05-07 14:32:41 WARN DNS Request completed user=rwilson ip=192.168.2.44
+2026-05-07 14:34:07 WARN DB Connection timeout user=student22 ip=10.0.16.88
+2026-05-07 14:34:57 WARN EMAIL Backup completed user=rwilson ip=10.0.15.44
+2026-05-07 14:35:47 ERROR API Large file upload detected user=pparker ip=192.168.2.44
+2026-05-07 14:36:55 ERROR DNS Printer offline user=mbrown ip=10.0.14.22
+2026-05-07 14:37:49 WARN FILE Schedule updated user=teacherA ip=10.0.16.88
+2026-05-07 14:38:03 WARN BACKUP VPN tunnel dropped user=mbrown ip=10.0.16.88
+2026-05-07 14:39:14 WARN DNS Assignment graded user=student22 ip=192.168.5.90
+2026-05-07 14:40:43 INFO SECURITY Large file upload detected user=teacherA ip=192.168.5.90
+2026-05-07 14:41:25 WARN CAMERA File deleted user=mbrown ip=10.0.14.22
+2026-05-07 14:41:48 INFO NETWORK Schedule updated user=mbrown ip=10.0.14.22
+2026-05-07 14:42:26 INFO DB Database replication lag user=pparker ip=10.0.15.44
+2026-05-07 14:43:04 ERROR LMS Device connected user=rwilson ip=10.0.16.88
+2026-05-07 14:43:46 ERROR DNS Schedule updated user=kmiller ip=10.0.16.88
+2026-05-07 14:43:58 ERROR PRINT Unauthorized request detected user=lturner ip=192.168.2.44
+2026-05-07 14:45:03 ERROR BACKUP Device connected user=student22 ip=192.168.2.44
+2026-05-07 14:46:02 WARN DHCP Password expiration warning user=mbrown ip=10.0.15.44
+2026-05-07 14:46:30 WARN NETWORK Snapshot created user=pparker ip=10.0.14.22
+2026-05-07 14:47:25 INFO DB Exam schedule published user=teacherA ip=10.0.15.44
+2026-05-07 14:48:07 ERROR EMAIL File deleted user=teacherA ip=192.168.2.44
+2026-05-07 14:48:26 INFO DB Remote connection established user=rwilson ip=10.0.14.22
+2026-05-07 14:49:00 WARN DNS Token validation failed user=admin01 ip=10.0.16.88
+2026-05-07 14:49:48 WARN EMAIL Student login successful user=teacherA ip=192.168.5.90
+2026-05-07 14:51:17 WARN AUTH VPN tunnel dropped user=asmith ip=10.0.14.22
+2026-05-07 14:52:24 ERROR LMS Guest network enabled user=jdoe ip=192.168.5.90
+2026-05-07 14:53:24 INFO DB Failed login attempt user=rwilson ip=192.168.5.90
+2026-05-07 14:54:39 WARN CAMERA Firewall rule conflict detected user=teacherA ip=10.0.14.22
+2026-05-07 14:55:25 ERROR LMS File deleted user=rwilson ip=192.168.5.90
+2026-05-07 14:55:54 WARN DHCP Attendance synced user=lturner ip=10.0.14.22

@@ -1,0 +1,53 @@
+2026-05-07 14:13:46 WARN AUTH Schedule updated user=admin01 ip=192.168.2.44
+2026-05-07 14:15:16 ERROR BACKUP Firewall rule conflict detected user=kmiller ip=192.168.5.90
+2026-05-07 14:15:56 INFO FILE Unauthorized request detected user=jdoe ip=192.168.5.90
+2026-05-07 14:17:03 INFO EMAIL File deleted user=jdoe ip=10.0.16.88
+2026-05-07 14:18:01 INFO LMS Student login successful user=pparker ip=10.0.16.88
+2026-05-07 14:18:23 ERROR DHCP Backup completed user=admin01 ip=10.0.14.22
+2026-05-07 14:19:23 ERROR NETWORK Schedule updated user=rwilson ip=192.168.5.90
+2026-05-07 14:19:41 INFO FILE Student login successful user=teacherA ip=192.168.2.44
+2026-05-07 14:21:08 ERROR BACKUP Large file upload detected user=mbrown ip=10.0.15.44
+2026-05-07 14:21:37 ERROR DNS Guest network enabled user=teacherA ip=10.0.16.88
+2026-05-07 14:22:12 INFO SECURITY File deleted user=pparker ip=10.0.16.88
+2026-05-07 14:23:08 ERROR SECURITY Request completed user=admin01 ip=10.0.15.44
+2026-05-07 14:23:32 INFO DB Motion detected user=pparker ip=10.0.14.22
+2026-05-07 14:23:49 ERROR DHCP Snapshot created user=admin01 ip=10.0.16.88
+2026-05-07 14:24:44 WARN DHCP Database replication lag user=lturner ip=192.168.2.44
+2026-05-07 14:25:27 WARN BACKUP Database replication lag user=rwilson ip=10.0.14.22
+2026-05-07 14:25:53 ERROR NETWORK Unauthorized request detected user=student22 ip=10.0.14.22
+2026-05-07 14:27:15 ERROR DB Request completed user=teacherA ip=10.0.15.44
+2026-05-07 14:28:08 ERROR DNS Student login successful user=pparker ip=10.0.15.44
+2026-05-07 14:28:29 ERROR DNS Motion detected user=lturner ip=10.0.14.22
+2026-05-07 14:28:57 WARN PRINT Snapshot created user=admin01 ip=10.0.15.44
+2026-05-07 14:29:37 INFO API Connection timeout user=asmith ip=10.0.14.22
+2026-05-07 14:30:27 ERROR DNS Schedule updated user=teacherA ip=10.0.15.44
+2026-05-07 14:31:01 WARN DHCP Request completed user=kmiller ip=192.168.2.44
+2026-05-07 14:32:16 WARN PRINT Printer offline user=student22 ip=192.168.5.90
+2026-05-07 14:32:27 ERROR SECURITY Device connected user=jdoe ip=192.168.2.44
+2026-05-07 14:32:44 INFO EMAIL Disk usage exceeded threshold user=rwilson ip=192.168.5.90
+2026-05-07 14:33:22 ERROR PRINT Token validation failed user=rwilson ip=10.0.15.44
+2026-05-07 14:34:40 INFO EMAIL Assignment graded user=rwilson ip=10.0.15.44
+2026-05-07 14:35:39 INFO DB Large file upload detected user=asmith ip=192.168.5.90
+2026-05-07 14:35:53 WARN DHCP Device connected user=rwilson ip=192.168.5.90
+2026-05-07 14:37:21 INFO WIFI Guest network enabled user=pparker ip=10.0.16.88
+2026-05-07 14:38:36 INFO WIFI Student login successful user=lturner ip=10.0.15.44
+2026-05-07 14:39:32 INFO SECURITY Unauthorized request detected user=teacherA ip=192.168.5.90
+2026-05-07 14:40:35 ERROR CLASS Unauthorized request detected user=admin01 ip=10.0.16.88
+2026-05-07 14:41:22 ERROR DNS Student login successful user=student22 ip=10.0.15.44
+2026-05-07 14:42:43 WARN BACKUP Guest network enabled user=pparker ip=10.0.14.22
+2026-05-07 14:42:53 WARN DB Printer offline user=rwilson ip=192.168.2.44
+2026-05-07 14:44:17 INFO LMS Connection timeout user=mbrown ip=10.0.15.44
+2026-05-07 14:44:57 ERROR DNS Homework uploaded user=jdoe ip=192.168.2.44
+2026-05-07 14:46:21 ERROR DHCP Unauthorized request detected user=rwilson ip=192.168.5.90
+2026-05-07 14:46:59 INFO DHCP Unauthorized request detected user=pparker ip=10.0.15.44
+2026-05-07 14:47:27 ERROR DHCP Schedule updated user=rwilson ip=10.0.14.22
+2026-05-07 14:48:26 ERROR DB Motion detected user=pparker ip=192.168.2.44
+2026-05-07 14:49:32 INFO LMS VPN tunnel dropped user=teacherA ip=192.168.5.90
+2026-05-07 14:50:17 ERROR AUTH Snapshot created user=mbrown ip=10.0.14.22
+2026-05-07 14:51:00 ERROR LMS Guest network enabled user=asmith ip=10.0.15.44
+2026-05-07 14:51:18 WARN API Password expiration warning user=asmith ip=192.168.2.44
+2026-05-07 14:51:53 WARN DHCP Unauthorized request detected user=rwilson ip=10.0.16.88
+2026-05-07 14:52:41 WARN PRINT Large file upload detected user=rwilson ip=10.0.15.44
+2026-05-07 14:52:53 WARN CAMERA Exam schedule published user=student22 ip=10.0.14.22
+2026-05-07 14:53:26 INFO EMAIL Assignment graded user=student22 ip=10.0.16.88
+2026-05-07 14:54:44 INFO FILE Unauthorized request detected user=kmiller ip=10.0.15.44

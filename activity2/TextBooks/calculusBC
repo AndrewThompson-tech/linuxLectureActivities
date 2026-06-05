@@ -1,0 +1,34 @@
+https://www.foresthillshs.org/ourpages/auto/2011/9/17/35386410/APCalcProbBook.pdf
+
+2.2 Logically Thinking About Logic
+In each of the following problems, you are given a true statement. From the
+statement, determine which one of the three choices is logically equivalent.
+(You do not need to know what the words mean in order to determine the
+correct answer.)
+357. If it is raining, then I will go to the mall.
+A) If I go to the mall, then it is raining.
+B) If it is not raining, then I will not go to the mall.
+C) If I do not go to the mall, then it is not raining.
+358. If a snark is a grunk, then a quango is a trone.
+A) If a quango is a trone, then a snark is a grunk.
+B) If a quango is not a trone, then a snark is not a grunk.
+C) If a snark is not a grunk, then a quango is not a trone.
+359. If a function is linear, then the graph is not a parabola.
+A) If the graph is a parabola, then the function is not linear.
+B) If the graph is a parabola, then the function is linear.
+C) If the function is not linear, then the graph is a parabola.
+360. If a function has a vertical asymptote, then it is either rational, logarithmic, or trigonometric.
+A) If a function is rational, logarithmic, or trigonometric, then the function has a vertical
+asymptote.
+B) If a function is not rational, logarithmic, and trigonometric, then the function has no
+vertical asymptote.
+C) If a function is neither rational, logarithmic, and trigonometric, then the function has no
+vertical asymptote.
+361. If f(x) is continuous and f(a) = f(b), then there is a number c between a and b so that
+f(c) is the maximum of f(x).
+A) If f(x) is not continuous and f(a) = f(b), then there is not a number c between a and b
+so that f(c) is the maximum of f(x).
+B) If there is a number c between a and b so that f(c) is not the maximum of f(x), then
+either f(x) is not continuous or f(a) 6= f(b).
+C) If there is not a number c between a and b so that f(c) is the maximum of f(x), then
+f(x) is not continuous or f(a) 6= f(b).

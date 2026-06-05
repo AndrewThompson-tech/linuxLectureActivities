@@ -1,0 +1,328 @@
+https://www.math.toronto.edu/weiss/set_theory.pdf
+
+AN INTRODUCTION TO SET THEORY
+Professor William A. R. Weiss
+October 2, 2008
+
+Contents
+0 Introduction 7
+1 LOST 11
+2 FOUND 19
+3 The Axioms of Set Theory 23
+4 The Natural Numbers 31
+5 The Ordinal Numbers 41
+6 Relations and Orderings 53
+7 Cardinality 59
+8 There Is Nothing Real About The Real Numbers 65
+9 The Universe 73
+10 Reflection 79
+11 Elementary Submodels 89
+12 Constructibility 101
+13 Appendices 117
+.1 The Axioms of ZFC . . . . . . . . . . . . . . . . . . . . . . . . 117
+.2 Tentative Axioms . . . . . . . . . . . . . . . . . . . . . . . . . 11
+
+Preface
+These notes for a graduate course in set theory are on their way to becoming a book. They originated as handwritten notes in a course at the
+University of Toronto given by Prof. William Weiss. Cynthia Church produced the first electronic copy in December 2002. James Talmage Adams
+produced the copy here in February 2005. Chapters 1 to 9 are close to final form. Chapters 10, 11, and 12 are quite readable, but should not be
+considered as a final draft. One more chapter will be added.
+
+Chapter 0
+Introduction
+Set Theory is the true study of infinity. This alone assures the subject of a
+place prominent in human culture. But even more, Set Theory is the milieu
+in which mathematics takes place today. As such, it is expected to provide
+a firm foundation for the rest of mathematics. And it does—up to a point;
+we will prove theorems shedding light on this issue.
+Because the fundamentals of Set Theory are known to all mathematicians, basic problems in the subject seem elementary. Here are three simple
+statements about sets and functions. They look like they could appear on a
+homework assignment in an undergraduate course.
+1. For any two sets X and Y , either there is a one-to-one function from
+X into Y or a one-to-one function from Y into X.
+2. If there is a one-to-one function from X into Y and also a one-to-one
+function from Y into X, then there is a one-to-one function from X
+onto Y .
+3. If X is a subset of the real numbers, then either there is a one-to-one
+function from the set of real numbers into X or there is a one-to-one
+function from X into the set of rational numbers.
+They won’t appear on an assignment, however, because they are quite difficult to prove. Statement (2) is true; it is called the Schroder-Bernstein
+Theorem. The proof, if you haven’t seen it before, is quite tricky but nevertheless uses only standard ideas from the nineteenth century. Statement (1)
+is also true, but its proof needed a new concept from the twentieth century,
+a new axiom called the Axiom of Choice.
+Statement (3) actually was on a homework assignment of sorts. It was
+the first problem in a tremendously influential list of twenty-three problems
+posed by David Hilbert to the 1900 meeting of the International Congress of
+Mathematicians. Statement (3) is a reformulation of the famous Continuum
+Hypothesis. We don’t know if it is true or not, but there is hope that the
+twenty-first century will bring a solution. We do know, however, that another
+new axiom will be needed here. All these statements will be discussed later
+in the book.
+Although Elementary Set Theory is well-known and straightforward, the
+modern subject, Axiomatic Set Theory, is both conceptually more difficult
+and more interesting. Complex issues arise in Set Theory more than any
+other area of pure mathematics; in particular, Mathematical Logic is used in
+a fundamental way. Although the necessary logic is presented in this book,
+it would be beneficial for the reader to have taken a prior course in logic
+under the auspices of mathematics, computer science or philosophy. In fact,
+it would be beneficial for everyone to have had a course in logic, but most
+people seem to make their way in the world without one.
+In order to introduce one of the thorny issues, let’s consider the set of
+all those numbers which can be easily described, say in fewer then twenty
+English words. This leads to something called Richard’s Paradox. The set
+{x : x is a number which can be described
+in fewer than twenty English words}
+must be finite since there are only finitely many English words. Now, there
+are infinitely many counting numbers (i.e., the natural numbers) and so there
+must be some counting number (in fact infinitely many of them) which are not
+in our set. So there is a smallest counting number which is not in the set. This
+number can be uniquely described as “the smallest counting number which
+cannot be described in fewer than twenty English words”. Count them—14
+words. So the number must be in the set. But it can’t be in the set. That’s
+
+Our naive intuition about sets is wrong here. Not every collection of
+numbers with a description is a set. In fact it would be better to stay away
+from using languages like English to describe sets. Our first task will be to
+build a new language for describing sets, one in which such contradictions
+cannot arise.
+We also need to clarify exactly what is meant by “set”. What is a set?
+We do not know the complete answer to this question. Many problems are
+still unsolved simply because we do not know whether or not certain objects
+constitute a set or not. Most of the proposed new axioms for Set Theory are
+of this nature. Nevertheless, there is much that we do know about sets and
+this book is the beginning of the story
+
+Chapter 1
+LOST
+We construct a language suitable for describing sets.
+The symbols:
+variables v0, v1, v2, . . .
+equality symbol =
+membership symbol ∈
+logical connectives ∧,∨,¬,→,↔
+quantifiers ∀, ∃
+parentheses (,)
+The atomic formulas are strings of symbols of the form:
+(vi ∈ vj ) or (vi = vj )
+The collection of formulas of set theory is defined as follows:
+1. An atomic formula is a formula.
+2. If Φ is any formula, then (¬Φ) is also a formula.
+3. If Φ and Ψ are formulas, then (Φ ∧ Ψ) is also a formula
+
+4. If Φ and Ψ are formulas, then (Φ ∨ Ψ) is also a formula.
+5. If Φ and Ψ are formulas, then (Φ → Ψ) is also a formula.
+6. If Φ and Ψ are formulas, then (Φ ↔ Ψ) is also a formula.
+7. If Φ is a formula and vi
+is a variable, then (∀vi)Φ is also a formula.
+8. If Φ is a formula and vi
+is a variable, then (∃vi)Φ is also a formula.
+Furthermore, any formula is built up this way from atomic formulas and a
+finite number of applications of the inferences 2 through 8.
+Now that we have specified a language of set theory, we could specify
+a proof system. We will not do this here—see n different logic books for
+n different proof systems. However, these are essentially all the same—
+satisfying the completeness theorem (due to K. G¨odel) which essentially says
+that any formula either has a proof or it has an interpretation in which it
+is false (but not both!). In all these proof systems we have the usual logical
+equivalences which are common to everyday mathematics. For example:
+For any formulas Φ and Ψ:
+(¬(¬(Φ))) is equivalent to Φ;
+(Φ ∧ Ψ) is equivalent to ¬((¬Φ) ∨ (¬Ψ));
+(Φ → Ψ) is equivalent to ((¬Φ) ∨ Ψ);
+(Φ ↔ Ψ) is equivalent to ((Φ → Ψ) ∧ (Ψ → Φ));
+(∃vi)Φ is equivalent to (¬(∀vi)(¬Φ)); and,
+(Φ ↔ Ψ) is equivalent to (Ψ ↔ Φ).
+The complete collection of subformulas of a formula Φ is defined as follows:
+1. Φ is a subformula of Φ;
+2. If (¬Ψ) is a subformula of Φ, then so is Ψ;
+
+Chapter 2
+FOUND
+The language of set theory is very precise, but it is extremely difficult for us
+to read mathematical formulas in that language. We need to find a way to
+make these formulas more intelligible.
+In order to avoid the inconsistencies associated with Richard’s paradox,
+we must ensure that the formula Φ in the class {vj
+: Φ} is indeed a proper
+formula of the language of set theory—or, at least, can be converted to a
+proper formula once the abbreviations are eliminated. It is not so important
+that we actually write classes using proper formulas, but what is important is
+that whatever formula we write down can be converted into a proper formula
+by eliminating abbreviations and slang.
+We can now relax our formalism if we keep the previous paragraph in
+mind. Let’s adopt these conventions.
+1. We can use any letters that we like for variables, not just v0, v1, v2, . . . .
+2. We can freely omit parentheses and sometimes use brackets ] and [
+instead.
+3. We can write out “and” for “∧”, “or” for “∨”, “implies” for “→” and
+use the “if...then...” format as well as other common English expressions for the logical connectives and quantifiers.
+
+Chapter 3
+The Axioms of Set Theory
+We will explore the ZFC Axiom System. Each axiom should be “obviously
+true” in the context of those things that we desire to call sets. Because we
+cannot give a mathematical proof of a basic assumption, we must rely on
+intuition to determine truth, even if this feels uncomfortable. Beyond the
+issue of truth is the question of consistency. Since we are unable to prove
+that our assumptions are true, can we at least show that together they will
+not lead to a contradiction? Unfortunately, we cannot even do this—it is
+ruled out by the famous incompleteness theorems of K. G¨odel. Intuition is
+our only guide. We begin.
+We have the following axioms:
+The Axiom of Equality ∀x ∀y [x = y → ∀z (x ∈ z ↔ y ∈ z)]
+The Axiom of Extensionality ∀x ∀y [x = y ↔ ∀u (u ∈ x ↔ u ∈ y)]
+The Axiom of Existence ∃z z = ∅
+The Axiom of Pairing ∀x ∀y ∃z z = {x, y}
+Different authors give slightly different formulations of the ZFC axioms.
+All formulations are equivalent. Some authors omit the Axiom of Equality
+and Axiom of Existence because they are consequences of the usual logical
+background to all mathematics. We include them for emphasis. Redundancy
+is not a bad thing and there is considerable redundancy in this system.
+
+The following theorem gives some results that we would be quite willing
+to assume outright, were they not to follow from the axioms. The first three
+parts are immediate consequences of the Axiom of Extensionality.
+Theorem 1.
+1. ∀x x = x.
+2. ∀x ∀y x = y → y = x.
+3. ∀x ∀y ∀z [(x = y ∧ y = z) → x = z].
+4. ∀x ∀y ∃z z = hx, yi.
+5. ∀u ∀v ∀x ∀y [hu, vi = hx, yi ↔ (u = x ∧ v = y)].
+Exercise 1. Prove parts (4) and (5) of Theorem 1
+We now assert the existence of unions and intersections. No doubt the
+reader has experienced a symmetry between these two concepts. Here however, while the Union Axiom is used extensively, the Intersection Axiom is
+redundant and is omitted in most developments of the subject. We include
+it here because it has some educational value (see Exercise 4).
+The Union Axiom ∀x [x 6= ∅ → ∃z z = {w : (∃y ∈ x)(w ∈ y)}]
+The class {w : (∃y ∈ x)(w ∈ y)} is abbreviated as S
+x and called the “big
+union”.
+The Intersection Axiom ∀x [x 6= ∅ → ∃z z = {w : (∀y ∈ x)(w ∈ y)}]
+The class {w : (∀y ∈ x)(w ∈ y)} is abbreviated as T
+x and called the “big
+intersection”.
+The Axiom of Foundation ∀x [x 6= ∅ → (∃y ∈ x)(x ∩ y = ∅)]
+This axiom, while it may be “obviously true”, is not certainly obvious.
+Let’s investigate what it says: suppose there were a non-empty x such that
+(∀ y ∈ x) (x ∩ y 6= ∅). For any z1 ∈ x we would be able to get z2 ∈ z1 ∩x.
+Since z2 ∈ x we would be able to get z3 ∈ z2 ∩ x. The process continues
+forever:
+· · · ∈ z4 ∈ z3 ∈ z2 ∈ z1 ∈ x
+
+We wish to rule out such an infinite regress. We want our sets to be founded:
+each such sequence should eventually end with the empty set. Hence the
+name of the axiom, which is also known as the Axiom of Regularity. It is
+nevertheless best understood by its consequences.
+Theorem 2.
+1. ∀x ∀y ∃z z = x ∪ y.
+2. ∀x ∀y ∃z z = x ∩ y.
+3. ∀x ∀y x ∈ y → y /∈ x.
+4. ∀x x /∈ x.
+Exercise 2. Prove Theorem 2.
+Let f(x) denote the class S
+{y : hx, yi ∈ f}.
+Exercise 3. Suppose f is a function and x ∈ dom(f). Prove that
+hx, yi ∈ f iff y = f(x).
+Suppose that x is a set and that there is some way of removing each
+element u ∈ x and replacing u with some element v. Would the result be
+a set? Well, of course—provided there are no tricks here. That is, there
+should be a well defined replacement procedure which ensures that each u is
+replaced by only one v. This well defined procedure should be described by
+a formula, Φ, in the language of set theory. We can guarantee that each u is
+replaced by exactly one v by insisting that ∀u ∈ x ∃!v Φ(x, u, v).
+We would like to obtain an axiom, written in the language of set theory
+stating that for each set x and each such formula Φ we get a set z. However,
+this is impossible. We cannot express “for each formula” in the language of
+set theory—in fact this formal language was designed for the express purpose
+of avoiding such expressions which bring us perilously close to Richard’s
+Paradox.
+The answer to this conundrum is to utilise not just one axiom, but infinitely many—one axiom for each formula of the language of set theory.
+Such a system is called an axiom scheme.
+26 CHAPTER 3. THE AXIOMS OF SET THEORY
+The Replacement Axiom Scheme
+For each formula Φ(x, u, v, w1, . . . , wn) of the language of set theory, we have
+the axiom:
+∀w1 . . . ∀wn ∀x [∀u ∈ x ∃!v Φ → ∃z z = {v : ∃u ∈ x Φ}]
+Note that we have allowed Φ to have w1, . . . , wn as parameters, that is,
+free variables which may be used to specify various procedures in various
+contexts within a mathematical proof. This is illustrated by the following
+theorem.
+Theorem 3. ∀x ∀y ∃z z = x × y.
+Proof. From Theorem 1 parts (4) and (5), for all t ∈ y we get
+∀u ∈ x ∃!v v = hu, ti.
+We now use Replacement with the formula “Φ(x, u, v, t)” as “v = hu, ti”; t
+is a parameter. We obtain, for each t ∈ y:
+∃q q = {v : ∃u ∈ x v = hu, ti}.
+By Extensionality, in fact ∀t ∈ y ∃!q q = {v : ∃u ∈ x v = hu, ti}.
+We again use Replacement, this time with the formula Φ(y, t, q, x) as
+“q = {v : ∃u ∈ x v = hu, ti}”; here x is a parameter. We obtain:
+∃r r = {q : ∃t ∈ y q = {v : ∃u ∈ x v = hu, ti}}
+By the Union Axiom ∃z z =
+S
+r and so we have:
+z = {p : ∃q [q ∈ r ∧ p ∈ q]}
+= {p : ∃q [(∃t ∈ y) q = {v : ∃u ∈ x v = hu, ti} ∧ p ∈ q]}
+= {p : (∃t ∈ y)(∃q)[q = {v : ∃u ∈ x v = hu, ti} ∧ p ∈ q]}
+= {p : (∃t ∈ y)p ∈ {v : ∃u ∈ x v = hu, ti}}
+= {p : (∃t ∈ y)(∃u ∈ x) p = hu, ti}
+= x × y
+
+Exercise 4. Show that the Intersection Axiom is indeed redundant.
+It is natural to believe that for any set x, the collection of those elements
+y ∈ x which satisfy some particular property should also be a set. Again, no
+tricks—the property should be specified by a formula of the language of set
+theory. Since this should hold for any formula, we are again led to a scheme.
+The Comprehension Scheme
+For each formula Φ(x, y, w1, . . . , wn) of the language of set theory, we have
+the statement:
+∀w1 . . . ∀wn ∀x ∃z z = {y : y ∈ x ∧ Φ(x, y, w1, . . . , wn)}
+This scheme could be another axiom scheme (and often is treated as such).
+However, this would be unnecessary, since the Comprehension Scheme follows
+from what we have already assumed. It is, in fact, a theorem scheme—that is,
+infinitely many theorems, one for each formula of the language of set theory.
+Of course we cannot write down infinitely many proofs, so how can we prove
+this theorem scheme?
+We give a uniform method for proving each instance of the scheme. So to
+be certain that any given instance of the theorem scheme is true, we consider
+the uniform method applied to that particular instance. We give this general
+method below.
+For each formula Φ(x, u, w1, . . . , wn) of the language of set theory we have:
+Theorem 4. Φ
+∀w1 . . . ∀wn ∀x ∃z z = {u : u ∈ x ∧ Φ}.
+Proof. Apply Replacement with the formula Ψ(x, u, v, w1, . . . , wn) given by:
+(Φ(x, u, w1, . . . , wn) → v = {u}) ∧ (¬Φ(x, u, w1, . . . , wn) → v = ∅)
+to obtain:
+∃y y = {v : (∃u ∈ x)[(Φ → v = {u}) ∧ (¬Φ → v = ∅)]}.
+28 CHAPTER 3. THE AXIOMS OF SET THEORY
+Note that {{u} : Φ(x, u, w1, . . . , wn)} ⊆ y and the only other possible element
+of y is ∅. Now let z =
+S
+y to finish the proof.
+Theorem 4 Φ can be thought of as infinitely many theorems, one for each
+Φ. The proof of any one of those theorems can be done in a finite number
+of steps, which invoke only a finite number of theorems or axioms. A proof
+cannot have infinite length, nor invoke infinitely many axioms or lemmas.
+We state the last of the “set behavior” axioms.
+The Axiom of Choice
+∀X [(∀x ∈ X ∀y ∈ X (x = y ↔ x ∩ y 6= ∅)) → ∃z (∀x ∈ X ∃!y y ∈ x ∩ z)]
+In human language, the Axiom of Choice says that if you have a collection
+X of pairwise disjoint non-empty sets, then you get a set z which contains
+one element from each set in the collection. Although the axiom gives the
+existence of some “choice set” z, there is no mention of uniqueness—there
+are quite likely many possible sets z which satisfy the axiom and we are given
+no formula which would single out any one particular z.
+The Axiom of Choice can be viewed as a kind of replacement, in which
+each set in the collection is replaced by one of its elements. This leads to the
+following useful reformulation which will be used in Theorem 22.
+Theorem 5. There is a choice function on any set of non-empty sets; i.e.,
+∀X [∅ ∈/ X → (∃f)(f : X →
+[
+X ∧ (∀x ∈ X)(f(x) ∈ x))].
+Proof. Given such an X, by Replacement there is a set
+Y = {{x} × x : x ∈ X}
+which satisfies the hypothesis of the Axiom of Choice. So, ∃z ∀y ∈ Y ∃!p p ∈
+y ∩ z. Let f = z ∩ (
+S
+Y ). Then f : X →
+S
+X and each f(x) ∈ x.

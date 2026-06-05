@@ -1,0 +1,53 @@
+2026-05-07 14:13:46 ERROR API Guest network enabled user=pparker ip=192.168.2.44
+2026-05-07 14:15:06 WARN PRINT Token validation failed user=student22 ip=192.168.2.44
+2026-05-07 14:16:31 INFO FILE Motion detected user=jdoe ip=10.0.14.22
+2026-05-07 14:16:51 INFO FILE Large file upload detected user=pparker ip=10.0.14.22
+2026-05-07 14:17:09 INFO WIFI Remote connection established user=pparker ip=10.0.14.22
+2026-05-07 14:18:07 ERROR CAMERA Homework uploaded user=rwilson ip=192.168.2.44
+2026-05-07 14:19:26 ERROR CAMERA Password expiration warning user=rwilson ip=192.168.5.90
+2026-05-07 14:19:55 ERROR DNS Token validation failed user=kmiller ip=10.0.16.88
+2026-05-07 14:20:23 INFO FILE Firewall rule conflict detected user=mbrown ip=192.168.5.90
+2026-05-07 14:20:36 WARN API Homework uploaded user=pparker ip=192.168.2.44
+2026-05-07 14:20:49 INFO WIFI Database replication lag user=asmith ip=10.0.14.22
+2026-05-07 14:21:07 WARN AUTH Request completed user=lturner ip=10.0.15.44
+2026-05-07 14:21:20 ERROR SECURITY Motion detected user=admin01 ip=192.168.2.44
+2026-05-07 14:21:30 INFO DNS VPN tunnel dropped user=teacherA ip=192.168.2.44
+2026-05-07 14:21:53 ERROR AUTH Remote connection established user=lturner ip=10.0.16.88
+2026-05-07 14:22:05 ERROR BACKUP File deleted user=admin01 ip=192.168.2.44
+2026-05-07 14:22:47 INFO SECURITY Request completed user=pparker ip=192.168.2.44
+2026-05-07 14:24:09 WARN API Large file upload detected user=lturner ip=192.168.5.90
+2026-05-07 14:24:40 ERROR DNS Guest network enabled user=lturner ip=10.0.14.22
+2026-05-07 14:25:40 ERROR SECURITY Request completed user=lturner ip=192.168.5.90
+2026-05-07 14:26:11 ERROR WIFI Remote connection established user=teacherA ip=192.168.5.90
+2026-05-07 14:26:22 INFO LMS VPN tunnel dropped user=rwilson ip=192.168.2.44
+2026-05-07 14:26:34 WARN WIFI Student login successful user=lturner ip=192.168.2.44
+2026-05-07 14:27:18 ERROR WIFI Guest network enabled user=pparker ip=10.0.14.22
+2026-05-07 14:28:32 INFO API Request completed user=kmiller ip=10.0.15.44
+2026-05-07 14:29:14 WARN PRINT Disk usage exceeded threshold user=student22 ip=192.168.5.90
+2026-05-07 14:30:25 INFO WIFI Failed login attempt user=pparker ip=192.168.2.44
+2026-05-07 14:31:24 ERROR SECURITY Disk usage exceeded threshold user=student22 ip=192.168.5.90
+2026-05-07 14:32:19 ERROR CLASS Snapshot created user=rwilson ip=10.0.16.88
+2026-05-07 14:32:39 INFO WIFI Password expiration warning user=jdoe ip=10.0.14.22
+2026-05-07 14:33:43 INFO DNS Schedule updated user=rwilson ip=10.0.16.88
+2026-05-07 14:34:13 WARN SECURITY File deleted user=admin01 ip=192.168.2.44
+2026-05-07 14:34:32 INFO CLASS Large file upload detected user=mbrown ip=10.0.16.88
+2026-05-07 14:34:57 ERROR WIFI Large file upload detected user=student22 ip=10.0.15.44
+2026-05-07 14:35:14 INFO SECURITY Password expiration warning user=rwilson ip=192.168.5.90
+2026-05-07 14:36:09 INFO SECURITY Attendance synced user=student22 ip=10.0.15.44
+2026-05-07 14:36:22 INFO API Exam schedule published user=pparker ip=10.0.15.44
+2026-05-07 14:36:51 ERROR CAMERA Attendance synced user=rwilson ip=10.0.15.44
+2026-05-07 14:38:16 ERROR EMAIL Snapshot created user=pparker ip=10.0.16.88
+2026-05-07 14:38:50 WARN LMS Disk usage exceeded threshold user=jdoe ip=10.0.16.88
+2026-05-07 14:39:21 INFO CAMERA Attendance synced user=admin01 ip=192.168.2.44
+2026-05-07 14:39:49 ERROR LMS Connection timeout user=teacherA ip=10.0.15.44
+2026-05-07 14:40:35 INFO CLASS Remote connection established user=mbrown ip=192.168.2.44
+2026-05-07 14:41:20 INFO DHCP Remote connection established user=pparker ip=10.0.16.88
+2026-05-07 14:42:22 ERROR DHCP Assignment graded user=teacherA ip=10.0.16.88
+2026-05-07 14:42:42 INFO SECURITY Snapshot created user=rwilson ip=192.168.2.44
+2026-05-07 14:43:54 ERROR API Snapshot created user=rwilson ip=192.168.2.44
+2026-05-07 14:45:08 WARN BACKUP Request completed user=rwilson ip=10.0.16.88
+2026-05-07 14:46:19 INFO DB Connection timeout user=lturner ip=192.168.5.90
+2026-05-07 14:46:47 INFO DB VPN tunnel dropped user=mbrown ip=10.0.15.44
+2026-05-07 14:47:31 WARN BACKUP Homework uploaded user=mbrown ip=10.0.16.88
+2026-05-07 14:48:19 ERROR DNS Unauthorized request detected user=admin01 ip=10.0.16.88
+2026-05-07 14:49:13 ERROR SECURITY Student login successful user=rwilson ip=10.0.16.88

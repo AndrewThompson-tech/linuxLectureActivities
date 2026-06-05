@@ -1,0 +1,2 @@
+Only come here when you have completeted the first four rooms.
+The 'challenge' file is an executable, how to execute an executable in linux?

@@ -1,0 +1,26 @@
+The school has been radied by a group of pirates! They stole, looted, and plundered the vast libraries. Worse than that, they locked
+your beloved principal in his office. You've been hired as detectives to figure out the key, unlock the door, and free the principal.
+
+The only way out is through the terminal. 
+
+Clues are hidden everywhere. 
+
+Some files lie. Some help. Some do not mean anything.
+
+Rules:
+1. No AI, use your brain. Ask your teammates or google. If you get stuck, every directory has a hint to guide you in the right direction.
+2. Do not delete, modify, or rename files.
+3. No brute forcing passwords or scripts. The challenge is about problem solving, not guessing.
+4. Everything can be solved using basic Linux commands. If something feels impossible, you're probably overthinking it.
+5. Use the terminal only. No file browser or GUI tools.
+6. Winning team gets a prize. Violation of these rules disqualifies your team. 
+
+
+Suggested order:
+Level1: Cafeteria, JanitorCloset, Serverroom, TextBooks
+Level2: classroom
+Level3: principalOffice
+
+
+
+

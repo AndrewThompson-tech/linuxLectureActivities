@@ -1,0 +1,53 @@
+2026-05-07 14:13:46 ERROR CLASS Disk usage exceeded threshold user=kmiller ip=192.168.2.44
+2026-05-07 14:15:03 ERROR DHCP Disk usage exceeded threshold user=student22 ip=192.168.2.44
+2026-05-07 14:16:16 INFO CAMERA Snapshot created user=jdoe ip=10.0.14.22
+2026-05-07 14:16:29 WARN CAMERA Connection timeout user=jdoe ip=10.0.15.44
+2026-05-07 14:17:27 INFO LMS Printer offline user=kmiller ip=192.168.2.44
+2026-05-07 14:18:17 INFO CAMERA Device connected user=lturner ip=10.0.15.44
+2026-05-07 14:19:36 INFO AUTH Snapshot created user=asmith ip=192.168.5.90
+2026-05-07 14:19:46 ERROR DHCP Request completed user=asmith ip=10.0.14.22
+2026-05-07 14:20:20 INFO DHCP Snapshot created user=lturner ip=10.0.14.22
+2026-05-07 14:20:59 WARN PRINT Password expiration warning user=pparker ip=192.168.2.44
+2026-05-07 14:21:09 INFO SECURITY Password expiration warning user=teacherA ip=10.0.14.22
+2026-05-07 14:22:09 ERROR EMAIL Snapshot created user=pparker ip=192.168.2.44
+2026-05-07 14:23:01 WARN SECURITY Backup completed user=rwilson ip=10.0.15.44
+2026-05-07 14:23:45 ERROR DNS Backup completed user=pparker ip=192.168.2.44
+2026-05-07 14:25:04 ERROR DHCP Homework uploaded user=jdoe ip=10.0.16.88
+2026-05-07 14:25:42 ERROR NETWORK Token validation failed user=teacherA ip=10.0.14.22
+2026-05-07 14:27:00 WARN FILE Backup completed user=pparker ip=10.0.14.22
+2026-05-07 14:27:26 ERROR FILE Unauthorized request detected user=admin01 ip=10.0.16.88
+2026-05-07 14:27:45 WARN DB Remote connection established user=admin01 ip=10.0.15.44
+2026-05-07 14:28:23 INFO WIFI Schedule updated user=kmiller ip=10.0.15.44
+2026-05-07 14:29:49 INFO DHCP Failed login attempt user=student22 ip=10.0.14.22
+2026-05-07 14:31:04 INFO DB Password expiration warning user=asmith ip=10.0.16.88
+2026-05-07 14:32:25 ERROR LMS Backup completed user=asmith ip=192.168.2.44
+2026-05-07 14:33:51 INFO DB VPN tunnel dropped user=teacherA ip=10.0.14.22
+2026-05-07 14:35:17 INFO SECURITY File deleted user=jdoe ip=10.0.15.44
+2026-05-07 14:36:45 ERROR FILE Password expiration warning user=rwilson ip=192.168.2.44
+2026-05-07 14:37:58 INFO DHCP Firewall rule conflict detected user=admin01 ip=192.168.5.90
+2026-05-07 14:38:35 WARN WIFI Connection timeout user=teacherA ip=192.168.2.44
+2026-05-07 14:39:02 ERROR CLASS Firewall rule conflict detected user=asmith ip=192.168.2.44
+2026-05-07 14:39:45 WARN EMAIL VPN tunnel dropped user=mbrown ip=10.0.14.22
+2026-05-07 14:41:02 ERROR LMS Exam schedule published user=teacherA ip=192.168.2.44
+2026-05-07 14:41:55 ERROR WIFI Device connected user=kmiller ip=192.168.2.44
+2026-05-07 14:42:58 ERROR LMS File deleted user=mbrown ip=10.0.15.44
+2026-05-07 14:44:28 ERROR NETWORK VPN tunnel dropped user=student22 ip=10.0.14.22
+2026-05-07 14:45:11 INFO API Attendance synced user=asmith ip=10.0.14.22
+2026-05-07 14:45:39 ERROR DHCP Token validation failed user=lturner ip=192.168.2.44
+2026-05-07 14:45:50 WARN EMAIL Assignment graded user=teacherA ip=10.0.16.88
+2026-05-07 14:46:19 INFO API Connection timeout user=kmiller ip=192.168.5.90
+2026-05-07 14:47:09 INFO DNS Device connected user=lturner ip=10.0.16.88
+2026-05-07 14:47:49 ERROR FILE Printer offline user=jdoe ip=10.0.15.44
+2026-05-07 14:48:35 WARN NETWORK Attendance synced user=kmiller ip=10.0.15.44
+2026-05-07 14:48:54 INFO DHCP Request completed user=student22 ip=10.0.16.88
+2026-05-07 14:49:54 WARN AUTH Large file upload detected user=asmith ip=10.0.16.88
+2026-05-07 14:50:28 WARN NETWORK Assignment graded user=mbrown ip=192.168.5.90
+2026-05-07 14:51:10 ERROR CAMERA Disk usage exceeded threshold user=mbrown ip=10.0.14.22
+2026-05-07 14:52:17 WARN CLASS Backup completed user=pparker ip=10.0.16.88
+2026-05-07 14:52:57 ERROR LMS File deleted user=asmith ip=10.0.15.44
+2026-05-07 14:53:53 WARN FILE Guest network enabled user=kmiller ip=10.0.16.88
+2026-05-07 14:55:16 ERROR BACKUP Student login successful user=kmiller ip=192.168.2.44
+2026-05-07 14:56:02 ERROR PRINT Remote connection established user=asmith ip=10.0.15.44
+2026-05-07 14:57:14 ERROR SECURITY Remote connection established user=teacherA ip=192.168.5.90
+2026-05-07 14:57:56 ERROR CAMERA Motion detected user=lturner ip=10.0.16.88
+2026-05-07 14:59:06 INFO FILE Device connected user=mbrown ip=192.168.2.44

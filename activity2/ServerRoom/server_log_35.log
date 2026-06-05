@@ -1,0 +1,53 @@
+2026-05-07 14:13:46 INFO WIFI Student login successful user=teacherA ip=10.0.15.44
+2026-05-07 14:14:20 ERROR CAMERA Remote connection established user=mbrown ip=10.0.14.22
+2026-05-07 14:14:34 WARN API Motion detected user=mbrown ip=192.168.2.44
+2026-05-07 14:15:39 INFO CLASS Password expiration warning user=student22 ip=10.0.14.22
+2026-05-07 14:16:37 WARN API Printer offline user=pparker ip=10.0.16.88
+2026-05-07 14:17:49 ERROR WIFI Token validation failed user=mbrown ip=10.0.16.88
+2026-05-07 14:18:40 INFO SECURITY Unauthorized request detected user=kmiller ip=192.168.2.44
+2026-05-07 14:18:53 WARN BACKUP Motion detected user=admin01 ip=10.0.15.44
+2026-05-07 14:20:01 ERROR PRINT Homework uploaded user=jdoe ip=10.0.14.22
+2026-05-07 14:21:23 INFO WIFI Homework uploaded user=admin01 ip=10.0.15.44
+2026-05-07 14:22:40 WARN BACKUP Snapshot created user=teacherA ip=192.168.5.90
+2026-05-07 14:23:02 INFO CLASS Motion detected user=teacherA ip=10.0.14.22
+2026-05-07 14:24:16 WARN PRINT Request completed user=pparker ip=10.0.16.88
+2026-05-07 14:25:14 WARN DHCP VPN tunnel dropped user=asmith ip=192.168.5.90
+2026-05-07 14:26:43 ERROR LMS Exam schedule published user=pparker ip=192.168.5.90
+2026-05-07 14:27:50 ERROR NETWORK Large file upload detected user=jdoe ip=10.0.16.88
+2026-05-07 14:28:17 ERROR API Request completed user=rwilson ip=10.0.14.22
+2026-05-07 14:28:49 INFO CAMERA Disk usage exceeded threshold user=lturner ip=192.168.2.44
+2026-05-07 14:29:50 ERROR WIFI Printer offline user=student22 ip=10.0.15.44
+2026-05-07 14:31:01 WARN BACKUP Database replication lag user=mbrown ip=10.0.15.44
+2026-05-07 14:32:14 INFO AUTH Firewall rule conflict detected user=rwilson ip=192.168.5.90
+2026-05-07 14:33:16 ERROR EMAIL Device connected user=lturner ip=10.0.15.44
+2026-05-07 14:34:35 WARN API Schedule updated user=mbrown ip=192.168.2.44
+2026-05-07 14:35:19 INFO AUTH Schedule updated user=kmiller ip=10.0.15.44
+2026-05-07 14:36:41 WARN WIFI Database replication lag user=lturner ip=10.0.15.44
+2026-05-07 14:37:08 INFO DNS Schedule updated user=asmith ip=10.0.15.44
+2026-05-07 14:37:21 INFO CLASS VPN tunnel dropped user=jdoe ip=10.0.16.88
+2026-05-07 14:38:50 WARN FILE Request completed user=admin01 ip=192.168.2.44
+2026-05-07 14:39:54 INFO SECURITY Failed login attempt user=student22 ip=10.0.16.88
+2026-05-07 14:40:33 INFO LMS Request completed user=rwilson ip=10.0.14.22
+2026-05-07 14:41:32 ERROR AUTH VPN tunnel dropped user=admin01 ip=10.0.15.44
+2026-05-07 14:41:54 WARN SECURITY Database replication lag user=kmiller ip=192.168.5.90
+2026-05-07 14:42:59 INFO FILE Motion detected user=mbrown ip=192.168.5.90
+2026-05-07 14:44:00 INFO SECURITY Snapshot created user=pparker ip=10.0.14.22
+2026-05-07 14:44:25 WARN AUTH Database replication lag user=asmith ip=10.0.15.44
+2026-05-07 14:45:05 INFO DNS File deleted user=rwilson ip=10.0.14.22
+2026-05-07 14:46:16 INFO EMAIL Password expiration warning user=mbrown ip=10.0.15.44
+2026-05-07 14:47:38 INFO DHCP Schedule updated user=admin01 ip=10.0.15.44
+2026-05-07 14:48:16 WARN AUTH Attendance synced user=jdoe ip=10.0.14.22
+2026-05-07 14:48:47 INFO CLASS Device connected user=pparker ip=10.0.15.44
+2026-05-07 14:49:34 WARN EMAIL Snapshot created user=rwilson ip=192.168.5.90
+2026-05-07 14:50:39 INFO NETWORK Student login successful user=jdoe ip=192.168.2.44
+2026-05-07 14:51:29 ERROR DHCP Disk usage exceeded threshold user=rwilson ip=10.0.16.88
+2026-05-07 14:52:21 ERROR BACKUP Large file upload detected user=kmiller ip=10.0.15.44
+2026-05-07 14:52:57 INFO API Student login successful user=pparker ip=10.0.14.22
+2026-05-07 14:53:12 ERROR NETWORK Snapshot created user=asmith ip=10.0.15.44
+2026-05-07 14:53:31 WARN DHCP Backup completed user=teacherA ip=10.0.16.88
+2026-05-07 14:54:06 INFO DB Schedule updated user=mbrown ip=10.0.15.44
+2026-05-07 14:54:52 WARN CAMERA Printer offline user=admin01 ip=192.168.2.44
+2026-05-07 14:56:14 ERROR FILE Homework uploaded user=jdoe ip=10.0.14.22
+2026-05-07 14:56:42 ERROR EMAIL File deleted user=rwilson ip=192.168.2.44
+2026-05-07 14:57:49 INFO EMAIL Password expiration warning user=rwilson ip=10.0.15.44
+2026-05-07 14:59:06 WARN NETWORK Homework uploaded user=rwilson ip=10.0.16.88

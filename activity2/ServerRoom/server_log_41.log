@@ -1,0 +1,53 @@
+2026-05-07 14:13:46 INFO CAMERA Remote connection established user=pparker ip=10.0.16.88
+2026-05-07 14:15:14 WARN AUTH Database replication lag user=jdoe ip=10.0.14.22
+2026-05-07 14:16:05 INFO NETWORK Assignment graded user=kmiller ip=192.168.5.90
+2026-05-07 14:16:15 INFO DNS Motion detected user=jdoe ip=10.0.14.22
+2026-05-07 14:16:27 INFO DNS Disk usage exceeded threshold user=admin01 ip=192.168.5.90
+2026-05-07 14:17:23 INFO LMS VPN tunnel dropped user=lturner ip=192.168.5.90
+2026-05-07 14:17:57 WARN API Unauthorized request detected user=admin01 ip=192.168.2.44
+2026-05-07 14:19:11 INFO FILE Exam schedule published user=asmith ip=10.0.15.44
+2026-05-07 14:20:01 WARN WIFI Exam schedule published user=rwilson ip=192.168.2.44
+2026-05-07 14:20:42 ERROR PRINT Request completed user=teacherA ip=10.0.15.44
+2026-05-07 14:21:04 WARN DB Exam schedule published user=jdoe ip=10.0.14.22
+2026-05-07 14:22:14 ERROR CLASS Motion detected user=teacherA ip=10.0.15.44
+2026-05-07 14:23:04 ERROR API Failed login attempt user=rwilson ip=192.168.2.44
+2026-05-07 14:23:31 ERROR AUTH Remote connection established user=asmith ip=192.168.2.44
+2026-05-07 14:24:19 WARN WIFI Assignment graded user=teacherA ip=10.0.15.44
+2026-05-07 14:25:31 WARN CAMERA Token validation failed user=teacherA ip=10.0.16.88
+2026-05-07 14:26:35 WARN CLASS Request completed user=admin01 ip=10.0.16.88
+2026-05-07 14:28:04 INFO SECURITY Exam schedule published user=student22 ip=192.168.5.90
+2026-05-07 14:29:04 INFO CAMERA Snapshot created user=jdoe ip=10.0.16.88
+2026-05-07 14:30:22 WARN DHCP Remote connection established user=mbrown ip=192.168.2.44
+2026-05-07 14:31:33 INFO SECURITY Device connected user=jdoe ip=192.168.2.44
+2026-05-07 14:31:47 ERROR PRINT VPN tunnel dropped user=rwilson ip=192.168.2.44
+2026-05-07 14:33:16 INFO DNS Failed login attempt user=kmiller ip=192.168.5.90
+2026-05-07 14:33:37 INFO DHCP File deleted user=mbrown ip=10.0.15.44
+2026-05-07 14:34:10 ERROR PRINT Firewall rule conflict detected user=admin01 ip=10.0.16.88
+2026-05-07 14:34:52 INFO FILE Token validation failed user=jdoe ip=10.0.15.44
+2026-05-07 14:35:34 INFO CLASS Disk usage exceeded threshold user=admin01 ip=10.0.15.44
+2026-05-07 14:37:02 ERROR CLASS Disk usage exceeded threshold user=rwilson ip=10.0.15.44
+2026-05-07 14:37:22 ERROR NETWORK Unauthorized request detected user=mbrown ip=10.0.14.22
+2026-05-07 14:37:35 WARN CLASS Guest network enabled user=pparker ip=192.168.2.44
+2026-05-07 14:38:28 INFO API Printer offline user=admin01 ip=10.0.14.22
+2026-05-07 14:39:42 WARN WIFI Password expiration warning user=asmith ip=10.0.15.44
+2026-05-07 14:40:04 ERROR SECURITY Guest network enabled user=rwilson ip=10.0.14.22
+2026-05-07 14:40:16 WARN CLASS Database replication lag user=student22 ip=192.168.5.90
+2026-05-07 14:40:45 WARN CLASS Exam schedule published user=asmith ip=192.168.2.44
+2026-05-07 14:41:05 WARN LMS Request completed user=teacherA ip=10.0.16.88
+2026-05-07 14:42:21 ERROR API Disk usage exceeded threshold user=student22 ip=192.168.2.44
+2026-05-07 14:43:13 WARN WIFI Backup completed user=lturner ip=192.168.2.44
+2026-05-07 14:44:31 INFO AUTH Student login successful user=jdoe ip=10.0.16.88
+2026-05-07 14:45:59 INFO DNS Device connected user=admin01 ip=10.0.15.44
+2026-05-07 14:47:29 ERROR EMAIL Remote connection established user=admin01 ip=192.168.2.44
+2026-05-07 14:47:51 INFO PRINT Backup completed user=kmiller ip=10.0.14.22
+2026-05-07 14:49:05 INFO DNS VPN tunnel dropped user=kmiller ip=10.0.14.22
+2026-05-07 14:49:40 ERROR CLASS Schedule updated user=rwilson ip=192.168.2.44
+2026-05-07 14:50:08 INFO SECURITY Disk usage exceeded threshold user=student22 ip=192.168.5.90
+2026-05-07 14:51:21 WARN CAMERA Snapshot created user=kmiller ip=192.168.2.44
+2026-05-07 14:52:50 ERROR DHCP Password expiration warning user=rwilson ip=192.168.2.44
+2026-05-07 14:53:21 ERROR DB Connection timeout user=admin01 ip=10.0.15.44
+2026-05-07 14:54:17 WARN WIFI Guest network enabled user=jdoe ip=10.0.16.88
+2026-05-07 14:55:04 ERROR EMAIL Device connected user=mbrown ip=10.0.14.22
+2026-05-07 14:55:37 WARN NETWORK Disk usage exceeded threshold user=teacherA ip=10.0.15.44
+2026-05-07 14:56:03 INFO BACKUP File deleted user=admin01 ip=10.0.16.88
+2026-05-07 14:57:15 INFO DB Unauthorized request detected user=jdoe ip=192.168.5.90

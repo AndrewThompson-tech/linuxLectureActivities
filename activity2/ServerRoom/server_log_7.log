@@ -1,0 +1,53 @@
+2026-05-07 14:13:46 ERROR EMAIL Large file upload detected user=admin01 ip=192.168.5.90
+2026-05-07 14:14:07 ERROR NETWORK Large file upload detected user=kmiller ip=10.0.16.88
+2026-05-07 14:14:50 WARN CAMERA Unauthorized request detected user=student22 ip=10.0.15.44
+2026-05-07 14:15:24 WARN DB Schedule updated user=pparker ip=10.0.15.44
+2026-05-07 14:16:19 ERROR DHCP Firewall rule conflict detected user=teacherA ip=10.0.15.44
+2026-05-07 14:16:56 INFO AUTH Large file upload detected user=lturner ip=192.168.5.90
+2026-05-07 14:17:14 INFO NETWORK File deleted user=lturner ip=10.0.16.88
+2026-05-07 14:18:02 WARN API Student login successful user=admin01 ip=10.0.16.88
+2026-05-07 14:18:34 WARN DNS Password expiration warning user=pparker ip=10.0.16.88
+2026-05-07 14:19:42 INFO BACKUP Unauthorized request detected user=student22 ip=192.168.2.44
+2026-05-07 14:20:09 ERROR PRINT Token validation failed user=rwilson ip=192.168.5.90
+2026-05-07 14:20:22 ERROR PRINT Guest network enabled user=admin01 ip=192.168.5.90
+2026-05-07 14:21:18 INFO BACKUP Request completed user=rwilson ip=10.0.16.88
+2026-05-07 14:22:34 WARN WIFI Connection timeout user=asmith ip=10.0.16.88
+2026-05-07 14:23:37 ERROR AUTH Firewall rule conflict detected user=jdoe ip=10.0.16.88
+2026-05-07 14:24:58 ERROR DHCP Printer offline user=student22 ip=10.0.15.44
+2026-05-07 14:25:13 INFO SECURITY Exam schedule published user=lturner ip=10.0.14.22
+2026-05-07 14:26:06 WARN PRINT Printer offline user=student22 ip=10.0.15.44
+2026-05-07 14:26:47 ERROR FILE Token validation failed user=admin01 ip=10.0.16.88
+2026-05-07 14:27:35 ERROR EMAIL VPN tunnel dropped user=jdoe ip=192.168.5.90
+2026-05-07 14:28:00 INFO NETWORK Firewall rule conflict detected user=kmiller ip=10.0.14.22
+2026-05-07 14:28:45 WARN PRINT Guest network enabled user=pparker ip=10.0.16.88
+2026-05-07 14:29:00 ERROR API Homework uploaded user=student22 ip=192.168.2.44
+2026-05-07 14:29:12 WARN NETWORK Firewall rule conflict detected user=pparker ip=10.0.14.22
+2026-05-07 14:29:25 WARN DB Homework uploaded user=jdoe ip=192.168.5.90
+2026-05-07 14:30:07 ERROR EMAIL Backup completed user=asmith ip=10.0.14.22
+2026-05-07 14:31:09 ERROR DB VPN tunnel dropped user=admin01 ip=10.0.14.22
+2026-05-07 14:32:01 ERROR DB Exam schedule published user=student22 ip=10.0.14.22
+2026-05-07 14:33:04 INFO NETWORK Homework uploaded user=lturner ip=10.0.15.44
+2026-05-07 14:33:26 ERROR LMS Motion detected user=mbrown ip=192.168.5.90
+2026-05-07 14:34:51 ERROR SECURITY Large file upload detected user=mbrown ip=10.0.16.88
+2026-05-07 14:35:11 WARN SECURITY Guest network enabled user=student22 ip=192.168.2.44
+2026-05-07 14:36:15 INFO WIFI Exam schedule published user=jdoe ip=10.0.14.22
+2026-05-07 14:37:12 INFO EMAIL Motion detected user=lturner ip=192.168.2.44
+2026-05-07 14:38:32 WARN CLASS File deleted user=rwilson ip=10.0.15.44
+2026-05-07 14:39:04 INFO DB Token validation failed user=kmiller ip=10.0.16.88
+2026-05-07 14:40:34 ERROR SECURITY Exam schedule published user=asmith ip=192.168.2.44
+2026-05-07 14:40:50 INFO LMS Remote connection established user=teacherA ip=192.168.2.44
+2026-05-07 14:41:03 WARN EMAIL Password expiration warning user=kmiller ip=10.0.14.22
+2026-05-07 14:41:34 INFO DB Disk usage exceeded threshold user=pparker ip=10.0.16.88
+2026-05-07 14:42:36 ERROR EMAIL Database replication lag user=student22 ip=10.0.15.44
+2026-05-07 14:43:31 WARN DNS Firewall rule conflict detected user=pparker ip=10.0.16.88
+2026-05-07 14:44:44 WARN DHCP VPN tunnel dropped user=student22 ip=192.168.5.90
+2026-05-07 14:45:05 ERROR DB File deleted user=lturner ip=10.0.15.44
+2026-05-07 14:45:55 WARN EMAIL VPN tunnel dropped user=student22 ip=10.0.16.88
+2026-05-07 14:46:46 INFO WIFI Exam schedule published user=rwilson ip=192.168.5.90
+2026-05-07 14:48:01 INFO CLASS Firewall rule conflict detected user=rwilson ip=192.168.5.90
+2026-05-07 14:48:40 INFO BACKUP Connection timeout user=rwilson ip=192.168.5.90
+2026-05-07 14:49:14 ERROR CAMERA Device connected user=jdoe ip=10.0.14.22
+2026-05-07 14:49:45 INFO LMS Device connected user=student22 ip=192.168.5.90
+2026-05-07 14:50:27 WARN DB Failed login attempt user=kmiller ip=10.0.15.44
+2026-05-07 14:51:18 WARN API Large file upload detected user=mbrown ip=192.168.2.44
+2026-05-07 14:52:45 INFO EMAIL Remote connection established user=admin01 ip=10.0.15.44

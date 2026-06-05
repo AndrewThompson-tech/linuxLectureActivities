@@ -1,0 +1,53 @@
+2026-05-07 14:13:46 WARN DB Failed login attempt user=jdoe ip=10.0.16.88
+2026-05-07 14:14:22 ERROR SECURITY Device connected user=mbrown ip=10.0.14.22
+2026-05-07 14:15:45 ERROR API Password expiration warning user=rwilson ip=10.0.14.22
+2026-05-07 14:16:21 WARN DHCP Exam schedule published user=admin01 ip=192.168.2.44
+2026-05-07 14:17:51 WARN NETWORK Failed login attempt user=mbrown ip=192.168.5.90
+2026-05-07 14:19:12 ERROR DNS Unauthorized request detected user=mbrown ip=10.0.14.22
+2026-05-07 14:20:36 WARN DHCP File deleted user=jdoe ip=10.0.14.22
+2026-05-07 14:21:35 INFO PRINT Database replication lag user=student22 ip=10.0.14.22
+2026-05-07 14:21:52 WARN AUTH Database replication lag user=lturner ip=10.0.16.88
+2026-05-07 14:23:22 WARN NETWORK VPN tunnel dropped user=kmiller ip=10.0.14.22
+2026-05-07 14:23:44 WARN SECURITY VPN tunnel dropped user=asmith ip=192.168.5.90
+2026-05-07 14:24:20 ERROR EMAIL VPN tunnel dropped user=teacherA ip=10.0.14.22
+2026-05-07 14:25:17 ERROR FILE Firewall rule conflict detected user=mbrown ip=192.168.2.44
+2026-05-07 14:26:32 INFO NETWORK Large file upload detected user=rwilson ip=192.168.5.90
+2026-05-07 14:27:36 INFO PRINT Backup completed user=teacherA ip=192.168.5.90
+2026-05-07 14:28:41 ERROR API File deleted user=admin01 ip=10.0.15.44
+2026-05-07 14:29:59 INFO LMS Schedule updated user=admin01 ip=192.168.5.90
+2026-05-07 14:31:03 INFO API Database replication lag user=rwilson ip=10.0.16.88
+2026-05-07 14:31:35 INFO DHCP Assignment graded user=admin01 ip=10.0.14.22
+2026-05-07 14:32:51 INFO DHCP Schedule updated user=pparker ip=10.0.14.22
+2026-05-07 14:34:04 ERROR WIFI Motion detected user=jdoe ip=192.168.5.90
+2026-05-07 14:35:24 INFO PRINT Disk usage exceeded threshold user=teacherA ip=10.0.16.88
+2026-05-07 14:36:31 ERROR PRINT Backup completed user=teacherA ip=10.0.14.22
+2026-05-07 14:37:22 INFO CLASS Database replication lag user=asmith ip=192.168.2.44
+2026-05-07 14:38:46 INFO EMAIL Attendance synced user=asmith ip=10.0.14.22
+2026-05-07 14:39:14 WARN CAMERA Assignment graded user=asmith ip=10.0.15.44
+2026-05-07 14:40:40 WARN EMAIL Failed login attempt user=jdoe ip=10.0.14.22
+2026-05-07 14:40:55 WARN PRINT Attendance synced user=admin01 ip=10.0.14.22
+2026-05-07 14:41:54 INFO AUTH Token validation failed user=jdoe ip=10.0.15.44
+2026-05-07 14:42:05 WARN CAMERA Homework uploaded user=jdoe ip=10.0.16.88
+2026-05-07 14:42:53 WARN DHCP Connection timeout user=mbrown ip=192.168.5.90
+2026-05-07 14:43:34 WARN BACKUP Backup completed user=rwilson ip=10.0.15.44
+2026-05-07 14:44:21 INFO CAMERA Schedule updated user=asmith ip=192.168.5.90
+2026-05-07 14:45:18 INFO DB Disk usage exceeded threshold user=rwilson ip=10.0.16.88
+2026-05-07 14:45:44 INFO DHCP Token validation failed user=asmith ip=10.0.16.88
+2026-05-07 14:45:55 WARN EMAIL Unauthorized request detected user=kmiller ip=10.0.14.22
+2026-05-07 14:46:25 WARN CLASS Printer offline user=kmiller ip=10.0.16.88
+2026-05-07 14:46:59 WARN EMAIL Request completed user=student22 ip=192.168.5.90
+2026-05-07 14:47:53 WARN SECURITY Database replication lag user=teacherA ip=192.168.2.44
+2026-05-07 14:48:58 WARN EMAIL Request completed user=kmiller ip=10.0.14.22
+2026-05-07 14:49:32 INFO AUTH Unauthorized request detected user=teacherA ip=192.168.2.44
+2026-05-07 14:50:13 INFO CLASS Homework uploaded user=mbrown ip=10.0.15.44
+2026-05-07 14:50:55 ERROR DHCP Connection timeout user=mbrown ip=10.0.14.22
+2026-05-07 14:51:46 WARN DB Schedule updated user=teacherA ip=10.0.16.88
+2026-05-07 14:52:34 ERROR CAMERA Device connected user=admin01 ip=10.0.15.44
+2026-05-07 14:53:31 INFO SECURITY Remote connection established user=rwilson ip=10.0.16.88
+2026-05-07 14:53:42 INFO NETWORK Failed login attempt user=mbrown ip=192.168.2.44
+2026-05-07 14:55:06 WARN DB Attendance synced user=lturner ip=10.0.15.44
+2026-05-07 14:56:13 WARN PRINT Device connected user=rwilson ip=10.0.16.88
+2026-05-07 14:56:50 WARN PRINT Snapshot created user=jdoe ip=10.0.14.22
+2026-05-07 14:58:19 WARN CAMERA Remote connection established user=rwilson ip=192.168.2.44
+2026-05-07 14:59:04 WARN DHCP Large file upload detected user=asmith ip=10.0.14.22
+2026-05-07 15:00:05 ERROR CLASS Failed login attempt user=student22 ip=10.0.16.88

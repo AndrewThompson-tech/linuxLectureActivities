@@ -1,0 +1,53 @@
+2026-05-07 14:13:46 INFO AUTH Request completed user=student22 ip=10.0.14.22
+2026-05-07 14:14:44 INFO PRINT Device connected user=rwilson ip=192.168.5.90
+2026-05-07 14:15:16 WARN CLASS Remote connection established user=pparker ip=192.168.2.44
+2026-05-07 14:15:27 ERROR DNS Disk usage exceeded threshold user=teacherA ip=10.0.15.44
+2026-05-07 14:16:38 INFO LMS Homework uploaded user=pparker ip=192.168.5.90
+2026-05-07 14:17:54 ERROR LMS Request completed user=admin01 ip=10.0.15.44
+2026-05-07 14:18:59 WARN DNS Snapshot created user=kmiller ip=10.0.15.44
+2026-05-07 14:20:06 ERROR LMS Token validation failed user=teacherA ip=10.0.14.22
+2026-05-07 14:20:31 WARN PRINT Exam schedule published user=admin01 ip=192.168.2.44
+2026-05-07 14:21:58 INFO EMAIL Exam schedule published user=asmith ip=10.0.15.44
+2026-05-07 14:22:15 INFO DB Password expiration warning user=student22 ip=192.168.2.44
+2026-05-07 14:22:38 ERROR API Password expiration warning user=mbrown ip=192.168.2.44
+2026-05-07 14:24:03 WARN API VPN tunnel dropped user=admin01 ip=192.168.5.90
+2026-05-07 14:24:16 INFO DB Request completed user=asmith ip=192.168.2.44
+2026-05-07 14:24:35 INFO LMS VPN tunnel dropped user=mbrown ip=192.168.2.44
+2026-05-07 14:25:30 WARN DB Homework uploaded user=student22 ip=192.168.2.44
+2026-05-07 14:26:47 INFO EMAIL Exam schedule published user=jdoe ip=10.0.14.22
+2026-05-07 14:27:35 WARN CLASS Disk usage exceeded threshold user=student22 ip=192.168.5.90
+2026-05-07 14:28:36 INFO API Attendance synced user=admin01 ip=192.168.2.44
+2026-05-07 14:29:11 ERROR DNS Exam schedule published user=pparker ip=10.0.14.22
+2026-05-07 14:29:49 INFO SECURITY Firewall rule conflict detected user=kmiller ip=10.0.16.88
+2026-05-07 14:30:23 WARN SECURITY Guest network enabled user=admin01 ip=10.0.15.44
+2026-05-07 14:31:05 INFO SECURITY Firewall rule conflict detected user=kmiller ip=10.0.14.22
+2026-05-07 14:32:15 ERROR DB Large file upload detected user=kmiller ip=10.0.14.22
+2026-05-07 14:33:37 INFO API Exam schedule published user=pparker ip=10.0.15.44
+2026-05-07 14:34:13 INFO FILE Unauthorized request detected user=pparker ip=10.0.15.44
+2026-05-07 14:35:21 INFO CLASS Unauthorized request detected user=pparker ip=10.0.16.88
+2026-05-07 14:35:43 ERROR SECURITY Large file upload detected user=teacherA ip=10.0.15.44
+2026-05-07 14:36:53 INFO API Firewall rule conflict detected user=mbrown ip=10.0.15.44
+2026-05-07 14:37:24 ERROR NETWORK Database replication lag user=kmiller ip=10.0.15.44
+2026-05-07 14:38:54 WARN EMAIL Attendance synced user=kmiller ip=10.0.14.22
+2026-05-07 14:39:33 INFO DHCP Connection timeout user=jdoe ip=10.0.15.44
+2026-05-07 14:41:03 ERROR WIFI Large file upload detected user=jdoe ip=10.0.14.22
+2026-05-07 14:42:15 WARN LMS Device connected user=admin01 ip=192.168.5.90
+2026-05-07 14:43:33 WARN PRINT Failed login attempt user=teacherA ip=10.0.14.22
+2026-05-07 14:43:52 INFO BACKUP Homework uploaded user=admin01 ip=192.168.5.90
+2026-05-07 14:44:16 ERROR API Request completed user=lturner ip=10.0.14.22
+2026-05-07 14:45:00 WARN EMAIL Large file upload detected user=student22 ip=192.168.2.44
+2026-05-07 14:45:13 ERROR API Backup completed user=asmith ip=192.168.2.44
+2026-05-07 14:45:49 INFO DNS Database replication lag user=student22 ip=10.0.15.44
+2026-05-07 14:46:01 WARN NETWORK Password expiration warning user=kmiller ip=192.168.5.90
+2026-05-07 14:47:30 WARN BACKUP Large file upload detected user=mbrown ip=10.0.16.88
+2026-05-07 14:48:59 WARN SECURITY Token validation failed user=pparker ip=10.0.15.44
+2026-05-07 14:50:15 WARN FILE Remote connection established user=admin01 ip=192.168.5.90
+2026-05-07 14:51:30 INFO WIFI Printer offline user=rwilson ip=10.0.14.22
+2026-05-07 14:51:55 ERROR AUTH Password expiration warning user=pparker ip=10.0.15.44
+2026-05-07 14:52:35 INFO FILE Database replication lag user=student22 ip=10.0.14.22
+2026-05-07 14:53:06 ERROR DB Password expiration warning user=student22 ip=192.168.2.44
+2026-05-07 14:53:45 ERROR DNS Schedule updated user=lturner ip=10.0.16.88
+2026-05-07 14:55:12 ERROR API Motion detected user=mbrown ip=10.0.16.88
+2026-05-07 14:55:58 INFO CLASS Failed login attempt user=pparker ip=10.0.16.88
+2026-05-07 14:57:24 ERROR LMS Password expiration warning user=asmith ip=10.0.15.44
+2026-05-07 14:57:49 INFO LMS Firewall rule conflict detected user=teacherA ip=10.0.14.22

@@ -1,0 +1,53 @@
+2026-05-07 14:13:46 ERROR CLASS Homework uploaded user=asmith ip=10.0.15.44
+2026-05-07 14:14:44 INFO NETWORK Schedule updated user=asmith ip=192.168.5.90
+2026-05-07 14:16:08 WARN WIFI Firewall rule conflict detected user=pparker ip=192.168.5.90
+2026-05-07 14:17:10 ERROR DNS Backup completed user=mbrown ip=192.168.2.44
+2026-05-07 14:18:29 ERROR API Failed login attempt user=teacherA ip=192.168.2.44
+2026-05-07 14:19:43 ERROR WIFI Token validation failed user=jdoe ip=10.0.15.44
+2026-05-07 14:20:00 INFO BACKUP Large file upload detected user=student22 ip=10.0.14.22
+2026-05-07 14:21:29 INFO CAMERA Schedule updated user=rwilson ip=192.168.5.90
+2026-05-07 14:22:31 INFO CAMERA Backup completed user=rwilson ip=192.168.2.44
+2026-05-07 14:23:35 ERROR DHCP Motion detected user=rwilson ip=10.0.15.44
+2026-05-07 14:23:46 WARN CLASS Token validation failed user=teacherA ip=10.0.16.88
+2026-05-07 14:24:21 INFO API File deleted user=kmiller ip=192.168.2.44
+2026-05-07 14:25:21 ERROR API Assignment graded user=kmiller ip=10.0.14.22
+2026-05-07 14:25:44 INFO BACKUP Snapshot created user=mbrown ip=10.0.14.22
+2026-05-07 14:26:11 ERROR BACKUP Firewall rule conflict detected user=lturner ip=10.0.15.44
+2026-05-07 14:26:23 WARN CLASS Connection timeout user=lturner ip=10.0.15.44
+2026-05-07 14:27:45 WARN DNS Request completed user=lturner ip=10.0.16.88
+2026-05-07 14:28:59 WARN DNS Student login successful user=teacherA ip=10.0.15.44
+2026-05-07 14:29:44 ERROR BACKUP Firewall rule conflict detected user=pparker ip=192.168.2.44
+2026-05-07 14:31:08 WARN PRINT Remote connection established user=lturner ip=192.168.2.44
+2026-05-07 14:32:01 ERROR API Schedule updated user=mbrown ip=10.0.14.22
+2026-05-07 14:33:24 INFO FILE Backup completed user=admin01 ip=10.0.15.44
+2026-05-07 14:34:22 ERROR DHCP Device connected user=lturner ip=10.0.16.88
+2026-05-07 14:35:20 WARN DB VPN tunnel dropped user=lturner ip=192.168.5.90
+2026-05-07 14:36:20 ERROR BACKUP Connection timeout user=student22 ip=192.168.2.44
+2026-05-07 14:36:59 WARN WIFI Connection timeout user=kmiller ip=10.0.16.88
+2026-05-07 14:38:09 INFO NETWORK Failed login attempt user=admin01 ip=10.0.16.88
+2026-05-07 14:39:10 WARN WIFI Database replication lag user=lturner ip=192.168.5.90
+2026-05-07 14:39:27 WARN NETWORK Unauthorized request detected user=kmiller ip=10.0.16.88
+2026-05-07 14:40:24 ERROR DHCP Password expiration warning user=kmiller ip=10.0.14.22
+2026-05-07 14:41:41 WARN DB VPN tunnel dropped user=kmiller ip=10.0.16.88
+2026-05-07 14:42:47 INFO PRINT Database replication lag user=admin01 ip=192.168.2.44
+2026-05-07 14:43:41 ERROR PRINT Device connected user=teacherA ip=192.168.2.44
+2026-05-07 14:44:48 INFO PRINT VPN tunnel dropped user=student22 ip=10.0.14.22
+2026-05-07 14:45:23 ERROR API Attendance synced user=student22 ip=10.0.16.88
+2026-05-07 14:45:46 ERROR LMS Password expiration warning user=kmiller ip=192.168.2.44
+2026-05-07 14:46:46 ERROR WIFI Snapshot created user=student22 ip=10.0.14.22
+2026-05-07 14:48:02 INFO BACKUP Request completed user=asmith ip=192.168.2.44
+2026-05-07 14:48:41 ERROR SECURITY Assignment graded user=asmith ip=10.0.15.44
+2026-05-07 14:49:45 INFO SECURITY File deleted user=mbrown ip=10.0.16.88
+2026-05-07 14:51:13 INFO DHCP Homework uploaded user=kmiller ip=192.168.2.44
+2026-05-07 14:52:41 INFO LMS Disk usage exceeded threshold user=admin01 ip=192.168.5.90
+2026-05-07 14:53:45 WARN EMAIL Snapshot created user=lturner ip=192.168.5.90
+2026-05-07 14:54:20 ERROR WIFI Student login successful user=asmith ip=192.168.5.90
+2026-05-07 14:55:23 INFO AUTH Motion detected user=pparker ip=192.168.5.90
+2026-05-07 14:55:37 WARN DNS Disk usage exceeded threshold user=rwilson ip=192.168.5.90
+2026-05-07 14:56:45 INFO EMAIL Printer offline user=rwilson ip=10.0.15.44
+2026-05-07 14:58:10 ERROR DB Backup completed user=asmith ip=10.0.15.44
+2026-05-07 14:59:00 WARN BACKUP Printer offline user=pparker ip=10.0.15.44
+2026-05-07 15:00:15 INFO WIFI Device connected user=student22 ip=192.168.5.90
+2026-05-07 15:01:18 WARN DB Disk usage exceeded threshold user=admin01 ip=192.168.2.44
+2026-05-07 15:02:05 INFO DB Remote connection established user=admin01 ip=10.0.15.44
+2026-05-07 15:03:25 INFO CAMERA Large file upload detected user=pparker ip=192.168.5.90

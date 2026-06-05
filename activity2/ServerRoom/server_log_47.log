@@ -1,0 +1,53 @@
+2026-05-07 14:13:46 WARN DNS Exam schedule published user=rwilson ip=10.0.16.88
+2026-05-07 14:14:25 WARN CLASS Snapshot created user=rwilson ip=10.0.16.88
+2026-05-07 14:15:25 INFO BACKUP Disk usage exceeded threshold user=admin01 ip=10.0.14.22
+2026-05-07 14:16:50 ERROR CLASS File deleted user=student22 ip=10.0.16.88
+2026-05-07 14:17:37 ERROR API Connection timeout user=lturner ip=192.168.2.44
+2026-05-07 14:18:52 WARN NETWORK Backup completed user=student22 ip=10.0.14.22
+2026-05-07 14:20:16 INFO NETWORK Attendance synced user=lturner ip=192.168.5.90
+2026-05-07 14:20:31 WARN PRINT Schedule updated user=student22 ip=192.168.2.44
+2026-05-07 14:20:55 INFO SECURITY Snapshot created user=lturner ip=10.0.15.44
+2026-05-07 14:21:15 ERROR EMAIL Request completed user=pparker ip=192.168.5.90
+2026-05-07 14:21:58 WARN EMAIL Snapshot created user=kmiller ip=10.0.16.88
+2026-05-07 14:22:22 INFO LMS Connection timeout user=teacherA ip=10.0.16.88
+2026-05-07 14:23:11 INFO DNS Remote connection established user=kmiller ip=10.0.16.88
+2026-05-07 14:23:38 INFO NETWORK Motion detected user=asmith ip=10.0.15.44
+2026-05-07 14:24:01 WARN PRINT Exam schedule published user=pparker ip=10.0.15.44
+2026-05-07 14:24:40 WARN NETWORK Large file upload detected user=asmith ip=192.168.5.90
+2026-05-07 14:25:03 INFO PRINT Schedule updated user=admin01 ip=10.0.16.88
+2026-05-07 14:26:08 INFO NETWORK Assignment graded user=rwilson ip=192.168.2.44
+2026-05-07 14:26:59 INFO FILE Failed login attempt user=lturner ip=10.0.14.22
+2026-05-07 14:27:31 WARN SECURITY Backup completed user=rwilson ip=10.0.16.88
+2026-05-07 14:27:49 INFO SECURITY Connection timeout user=asmith ip=192.168.5.90
+2026-05-07 14:28:10 INFO DB Token validation failed user=jdoe ip=10.0.16.88
+2026-05-07 14:29:06 ERROR WIFI Large file upload detected user=asmith ip=192.168.2.44
+2026-05-07 14:30:01 INFO AUTH Disk usage exceeded threshold user=kmiller ip=10.0.15.44
+2026-05-07 14:30:44 ERROR LMS VPN tunnel dropped user=asmith ip=10.0.16.88
+2026-05-07 14:31:54 WARN DNS Snapshot created user=student22 ip=10.0.14.22
+2026-05-07 14:32:19 ERROR FILE Database replication lag user=kmiller ip=10.0.15.44
+2026-05-07 14:32:53 INFO FILE Schedule updated user=student22 ip=10.0.15.44
+2026-05-07 14:33:39 INFO PRINT Token validation failed user=asmith ip=192.168.5.90
+2026-05-07 14:34:04 WARN CAMERA Unauthorized request detected user=asmith ip=192.168.5.90
+2026-05-07 14:35:22 ERROR BACKUP Snapshot created user=jdoe ip=10.0.14.22
+2026-05-07 14:36:34 ERROR EMAIL Failed login attempt user=teacherA ip=192.168.2.44
+2026-05-07 14:37:17 INFO SECURITY Attendance synced user=admin01 ip=192.168.5.90
+2026-05-07 14:38:46 WARN LMS Unauthorized request detected user=admin01 ip=10.0.16.88
+2026-05-07 14:39:06 WARN AUTH Motion detected user=pparker ip=192.168.2.44
+2026-05-07 14:39:59 ERROR FILE Homework uploaded user=teacherA ip=192.168.5.90
+2026-05-07 14:41:27 INFO FILE Exam schedule published user=admin01 ip=10.0.16.88
+2026-05-07 14:41:51 INFO SECURITY Assignment graded user=lturner ip=192.168.5.90
+2026-05-07 14:42:50 WARN CLASS Token validation failed user=pparker ip=10.0.14.22
+2026-05-07 14:43:14 INFO LMS Connection timeout user=lturner ip=10.0.14.22
+2026-05-07 14:43:26 INFO FILE Attendance synced user=rwilson ip=10.0.16.88
+2026-05-07 14:44:49 ERROR API Snapshot created user=student22 ip=192.168.5.90
+2026-05-07 14:46:15 INFO API Motion detected user=lturner ip=192.168.2.44
+2026-05-07 14:47:06 ERROR CAMERA Homework uploaded user=kmiller ip=10.0.16.88
+2026-05-07 14:48:19 INFO FILE Password expiration warning user=lturner ip=192.168.2.44
+2026-05-07 14:49:27 WARN DB Student login successful user=pparker ip=192.168.2.44
+2026-05-07 14:49:52 INFO PRINT Homework uploaded user=kmiller ip=10.0.15.44
+2026-05-07 14:50:39 WARN NETWORK Guest network enabled user=student22 ip=10.0.15.44
+2026-05-07 14:51:19 WARN FILE Password expiration warning user=rwilson ip=10.0.16.88
+2026-05-07 14:51:43 INFO BACKUP Remote connection established user=teacherA ip=192.168.2.44
+2026-05-07 14:52:17 WARN NETWORK Password expiration warning user=rwilson ip=192.168.5.90
+2026-05-07 14:53:32 ERROR CAMERA Schedule updated user=lturner ip=10.0.16.88
+2026-05-07 14:53:49 ERROR AUTH Token validation failed user=teacherA ip=10.0.15.44

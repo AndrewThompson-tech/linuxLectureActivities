@@ -1,0 +1,53 @@
+2026-05-07 14:13:46 WARN FILE Request completed user=lturner ip=10.0.16.88
+2026-05-07 14:14:14 WARN DNS Disk usage exceeded threshold user=jdoe ip=10.0.16.88
+2026-05-07 14:15:01 WARN API Guest network enabled user=kmiller ip=192.168.2.44
+2026-05-07 14:15:20 ERROR LMS Token validation failed user=mbrown ip=10.0.15.44
+2026-05-07 14:16:43 WARN EMAIL Backup completed user=mbrown ip=192.168.2.44
+2026-05-07 14:17:10 WARN API Guest network enabled user=rwilson ip=10.0.14.22
+2026-05-07 14:18:35 ERROR DB Motion detected user=asmith ip=10.0.14.22
+2026-05-07 14:19:07 ERROR DB Failed login attempt user=kmiller ip=10.0.16.88
+2026-05-07 14:20:03 ERROR DNS Homework uploaded user=student22 ip=10.0.16.88
+2026-05-07 14:20:15 INFO BACKUP Attendance synced user=pparker ip=10.0.16.88
+2026-05-07 14:20:52 WARN API Connection timeout user=mbrown ip=10.0.16.88
+2026-05-07 14:22:14 INFO CAMERA Large file upload detected user=jdoe ip=192.168.2.44
+2026-05-07 14:22:50 INFO FILE Guest network enabled user=rwilson ip=10.0.16.88
+2026-05-07 14:23:19 WARN BACKUP Schedule updated user=lturner ip=10.0.15.44
+2026-05-07 14:24:32 ERROR WIFI Exam schedule published user=lturner ip=192.168.5.90
+2026-05-07 14:26:01 INFO API Backup completed user=admin01 ip=10.0.16.88
+2026-05-07 14:26:31 WARN AUTH Backup completed user=mbrown ip=192.168.5.90
+2026-05-07 14:27:46 ERROR DNS Schedule updated user=admin01 ip=192.168.5.90
+2026-05-07 14:28:27 INFO PRINT VPN tunnel dropped user=student22 ip=192.168.5.90
+2026-05-07 14:29:19 INFO CAMERA Homework uploaded user=pparker ip=10.0.14.22
+2026-05-07 14:30:29 ERROR WIFI Student login successful user=jdoe ip=192.168.5.90
+2026-05-07 14:31:25 INFO CAMERA Database replication lag user=jdoe ip=192.168.2.44
+2026-05-07 14:32:19 ERROR AUTH Backup completed user=jdoe ip=10.0.14.22
+2026-05-07 14:32:43 INFO CAMERA Homework uploaded user=asmith ip=10.0.15.44
+2026-05-07 14:32:59 INFO API Token validation failed user=rwilson ip=10.0.15.44
+2026-05-07 14:33:23 INFO SECURITY Printer offline user=asmith ip=10.0.14.22
+2026-05-07 14:34:05 INFO DNS Device connected user=mbrown ip=192.168.5.90
+2026-05-07 14:34:40 INFO FILE Firewall rule conflict detected user=kmiller ip=192.168.2.44
+2026-05-07 14:35:07 ERROR CAMERA Database replication lag user=admin01 ip=10.0.16.88
+2026-05-07 14:36:17 INFO LMS Guest network enabled user=student22 ip=10.0.15.44
+2026-05-07 14:37:28 WARN DB Homework uploaded user=rwilson ip=192.168.2.44
+2026-05-07 14:37:40 INFO EMAIL File deleted user=lturner ip=10.0.14.22
+2026-05-07 14:38:25 INFO PRINT Guest network enabled user=student22 ip=10.0.15.44
+2026-05-07 14:39:09 WARN API Password expiration warning user=pparker ip=10.0.14.22
+2026-05-07 14:39:34 ERROR EMAIL Homework uploaded user=student22 ip=10.0.15.44
+2026-05-07 14:40:48 WARN DNS Printer offline user=kmiller ip=192.168.5.90
+2026-05-07 14:41:33 ERROR LMS Unauthorized request detected user=pparker ip=10.0.16.88
+2026-05-07 14:42:48 ERROR AUTH Firewall rule conflict detected user=student22 ip=192.168.5.90
+2026-05-07 14:43:36 WARN BACKUP Device connected user=mbrown ip=192.168.2.44
+2026-05-07 14:44:04 INFO EMAIL Device connected user=student22 ip=192.168.5.90
+2026-05-07 14:44:59 WARN SECURITY Device connected user=student22 ip=10.0.14.22
+2026-05-07 14:45:42 INFO DHCP Exam schedule published user=admin01 ip=10.0.14.22
+2026-05-07 14:46:41 INFO DNS Remote connection established user=rwilson ip=192.168.5.90
+2026-05-07 14:47:42 INFO API VPN tunnel dropped user=admin01 ip=192.168.5.90
+2026-05-07 14:48:11 ERROR CLASS Schedule updated user=mbrown ip=192.168.2.44
+2026-05-07 14:49:04 ERROR DNS Attendance synced user=rwilson ip=10.0.16.88
+2026-05-07 14:50:03 INFO LMS Unauthorized request detected user=teacherA ip=10.0.15.44
+2026-05-07 14:50:34 INFO PRINT Connection timeout user=admin01 ip=192.168.2.44
+2026-05-07 14:51:24 WARN DNS Database replication lag user=mbrown ip=192.168.2.44
+2026-05-07 14:52:19 ERROR API Remote connection established user=student22 ip=192.168.2.44
+2026-05-07 14:52:38 INFO DNS File deleted user=teacherA ip=192.168.2.44
+2026-05-07 14:53:25 WARN DB Motion detected user=kmiller ip=10.0.16.88
+2026-05-07 14:54:12 ERROR DNS Large file upload detected user=rwilson ip=192.168.2.44

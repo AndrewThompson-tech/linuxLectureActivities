@@ -1,0 +1,53 @@
+2026-05-07 14:13:46 INFO PRINT Disk usage exceeded threshold user=kmiller ip=192.168.2.44
+2026-05-07 14:14:49 INFO CAMERA Exam schedule published user=asmith ip=10.0.15.44
+2026-05-07 14:16:13 ERROR LMS Remote connection established user=student22 ip=10.0.15.44
+2026-05-07 14:16:41 WARN WIFI Schedule updated user=jdoe ip=192.168.2.44
+2026-05-07 14:17:16 INFO FILE Disk usage exceeded threshold user=admin01 ip=192.168.2.44
+2026-05-07 14:18:03 INFO WIFI Motion detected user=jdoe ip=10.0.14.22
+2026-05-07 14:19:14 INFO SECURITY VPN tunnel dropped user=admin01 ip=10.0.15.44
+2026-05-07 14:19:48 ERROR CAMERA Student login successful user=pparker ip=10.0.15.44
+2026-05-07 14:20:38 WARN DB Backup completed user=student22 ip=10.0.15.44
+2026-05-07 14:21:18 INFO BACKUP Homework uploaded user=student22 ip=10.0.15.44
+2026-05-07 14:22:24 INFO CAMERA Failed login attempt user=mbrown ip=10.0.14.22
+2026-05-07 14:22:57 WARN BACKUP Schedule updated user=kmiller ip=10.0.15.44
+2026-05-07 14:23:46 WARN DB Device connected user=admin01 ip=10.0.16.88
+2026-05-07 14:24:00 WARN CLASS Failed login attempt user=rwilson ip=10.0.16.88
+2026-05-07 14:24:17 INFO LMS Exam schedule published user=asmith ip=10.0.14.22
+2026-05-07 14:25:32 WARN CLASS Assignment graded user=jdoe ip=192.168.5.90
+2026-05-07 14:26:41 ERROR CLASS Printer offline user=jdoe ip=10.0.14.22
+2026-05-07 14:27:24 ERROR BACKUP Firewall rule conflict detected user=mbrown ip=192.168.2.44
+2026-05-07 14:27:54 ERROR FILE Request completed user=asmith ip=10.0.15.44
+2026-05-07 14:28:29 ERROR DHCP Schedule updated user=teacherA ip=10.0.14.22
+2026-05-07 14:29:06 WARN BACKUP Homework uploaded user=teacherA ip=192.168.5.90
+2026-05-07 14:30:13 WARN BACKUP Backup completed user=asmith ip=192.168.5.90
+2026-05-07 14:30:48 ERROR WIFI Connection timeout user=admin01 ip=192.168.5.90
+2026-05-07 14:32:13 WARN DB Backup completed user=lturner ip=192.168.2.44
+2026-05-07 14:33:01 INFO API Attendance synced user=pparker ip=192.168.5.90
+2026-05-07 14:34:10 INFO WIFI Backup completed user=asmith ip=10.0.16.88
+2026-05-07 14:35:15 INFO WIFI Homework uploaded user=jdoe ip=10.0.14.22
+2026-05-07 14:35:41 INFO FILE Exam schedule published user=rwilson ip=192.168.2.44
+2026-05-07 14:36:35 WARN DNS Failed login attempt user=teacherA ip=10.0.14.22
+2026-05-07 14:36:47 WARN PRINT Assignment graded user=student22 ip=10.0.16.88
+2026-05-07 14:37:00 INFO PRINT Homework uploaded user=student22 ip=10.0.15.44
+2026-05-07 14:37:15 INFO NETWORK VPN tunnel dropped user=kmiller ip=10.0.16.88
+2026-05-07 14:38:34 WARN WIFI Guest network enabled user=asmith ip=10.0.14.22
+2026-05-07 14:39:44 ERROR LMS Motion detected user=rwilson ip=192.168.5.90
+2026-05-07 14:40:22 WARN SECURITY Assignment graded user=mbrown ip=192.168.5.90
+2026-05-07 14:41:35 ERROR SECURITY Guest network enabled user=admin01 ip=192.168.5.90
+2026-05-07 14:42:37 WARN DB Attendance synced user=rwilson ip=10.0.16.88
+2026-05-07 14:43:57 ERROR DNS Token validation failed user=mbrown ip=10.0.14.22
+2026-05-07 14:44:42 INFO SECURITY Motion detected user=asmith ip=10.0.16.88
+2026-05-07 14:45:49 INFO AUTH Password expiration warning user=pparker ip=10.0.14.22
+2026-05-07 14:46:43 INFO NETWORK Large file upload detected user=jdoe ip=192.168.2.44
+2026-05-07 14:47:55 ERROR EMAIL Failed login attempt user=teacherA ip=192.168.2.44
+2026-05-07 14:48:57 ERROR DB Motion detected user=student22 ip=192.168.5.90
+2026-05-07 14:49:44 INFO DNS Snapshot created user=student22 ip=192.168.2.44
+2026-05-07 14:50:50 ERROR DHCP Assignment graded user=kmiller ip=192.168.5.90
+2026-05-07 14:51:45 INFO API Student login successful user=pparker ip=10.0.16.88
+2026-05-07 14:52:17 ERROR NETWORK Homework uploaded user=mbrown ip=10.0.16.88
+2026-05-07 14:52:27 WARN DHCP Student login successful user=mbrown ip=10.0.14.22
+2026-05-07 14:52:43 INFO NETWORK Failed login attempt user=lturner ip=192.168.5.90
+2026-05-07 14:53:15 INFO FILE Backup completed user=admin01 ip=192.168.5.90
+2026-05-07 14:54:24 INFO EMAIL Attendance synced user=pparker ip=192.168.2.44
+2026-05-07 14:55:13 INFO SECURITY Large file upload detected user=kmiller ip=10.0.14.22
+2026-05-07 14:56:15 WARN AUTH Failed login attempt user=asmith ip=10.0.15.44

@@ -1,0 +1,53 @@
+2026-05-07 14:13:46 ERROR DHCP Student login successful user=jdoe ip=10.0.15.44
+2026-05-07 14:15:05 WARN WIFI Schedule updated user=student22 ip=10.0.16.88
+2026-05-07 14:15:58 ERROR NETWORK Firewall rule conflict detected user=lturner ip=192.168.5.90
+2026-05-07 14:17:00 ERROR CLASS File deleted user=asmith ip=192.168.5.90
+2026-05-07 14:17:39 WARN FILE Exam schedule published user=mbrown ip=192.168.2.44
+2026-05-07 14:19:01 WARN CLASS Backup completed user=mbrown ip=10.0.14.22
+2026-05-07 14:19:47 INFO BACKUP Firewall rule conflict detected user=mbrown ip=10.0.15.44
+2026-05-07 14:21:05 INFO FILE File deleted user=admin01 ip=10.0.16.88
+2026-05-07 14:21:29 INFO NETWORK Snapshot created user=student22 ip=10.0.14.22
+2026-05-07 14:21:59 ERROR CAMERA Student login successful user=kmiller ip=10.0.15.44
+2026-05-07 14:22:26 WARN WIFI Student login successful user=lturner ip=10.0.16.88
+2026-05-07 14:23:34 INFO WIFI Motion detected user=asmith ip=10.0.14.22
+2026-05-07 14:24:21 ERROR SECURITY Disk usage exceeded threshold user=kmiller ip=192.168.5.90
+2026-05-07 14:25:23 WARN NETWORK Connection timeout user=mbrown ip=192.168.2.44
+2026-05-07 14:26:47 INFO PRINT Disk usage exceeded threshold user=pparker ip=10.0.15.44
+2026-05-07 14:27:41 ERROR CLASS Password expiration warning user=asmith ip=10.0.16.88
+2026-05-07 14:28:56 WARN CAMERA Password expiration warning user=mbrown ip=10.0.15.44
+2026-05-07 14:30:09 ERROR WIFI Disk usage exceeded threshold user=lturner ip=10.0.16.88
+2026-05-07 14:31:28 INFO CAMERA Guest network enabled user=lturner ip=10.0.15.44
+2026-05-07 14:32:45 ERROR NETWORK Password expiration warning user=rwilson ip=10.0.14.22
+2026-05-07 14:33:36 WARN PRINT Large file upload detected user=lturner ip=10.0.14.22
+2026-05-07 14:34:10 ERROR PRINT Homework uploaded user=admin01 ip=10.0.15.44
+2026-05-07 14:35:18 WARN AUTH Large file upload detected user=teacherA ip=10.0.15.44
+2026-05-07 14:36:08 ERROR DNS Token validation failed user=asmith ip=192.168.2.44
+2026-05-07 14:37:24 WARN NETWORK Snapshot created user=pparker ip=192.168.5.90
+2026-05-07 14:38:20 ERROR SECURITY Large file upload detected user=pparker ip=10.0.15.44
+2026-05-07 14:39:47 WARN DB Backup completed user=student22 ip=192.168.2.44
+2026-05-07 14:40:49 WARN WIFI Guest network enabled user=teacherA ip=192.168.2.44
+2026-05-07 14:41:36 WARN SECURITY Disk usage exceeded threshold user=teacherA ip=192.168.5.90
+2026-05-07 14:42:25 INFO DNS Failed login attempt user=pparker ip=10.0.16.88
+2026-05-07 14:42:40 WARN AUTH Device connected user=rwilson ip=10.0.14.22
+2026-05-07 14:43:00 INFO BACKUP Large file upload detected user=teacherA ip=192.168.2.44
+2026-05-07 14:43:55 INFO CLASS Student login successful user=rwilson ip=10.0.15.44
+2026-05-07 14:44:38 ERROR DB Password expiration warning user=asmith ip=192.168.2.44
+2026-05-07 14:45:35 WARN DHCP Failed login attempt user=admin01 ip=192.168.2.44
+2026-05-07 14:46:30 ERROR DNS Request completed user=pparker ip=10.0.16.88
+2026-05-07 14:47:30 ERROR FILE Snapshot created user=asmith ip=10.0.15.44
+2026-05-07 14:48:06 INFO NETWORK Remote connection established user=asmith ip=10.0.14.22
+2026-05-07 14:49:01 ERROR CAMERA Database replication lag user=teacherA ip=192.168.5.90
+2026-05-07 14:49:29 INFO API Remote connection established user=kmiller ip=10.0.14.22
+2026-05-07 14:50:25 WARN API Student login successful user=jdoe ip=10.0.15.44
+2026-05-07 14:51:23 ERROR WIFI Failed login attempt user=mbrown ip=10.0.15.44
+2026-05-07 14:52:41 ERROR SECURITY Password expiration warning user=kmiller ip=192.168.5.90
+2026-05-07 14:53:34 ERROR API Homework uploaded user=kmiller ip=10.0.14.22
+2026-05-07 14:54:52 ERROR EMAIL Firewall rule conflict detected user=asmith ip=10.0.16.88
+2026-05-07 14:55:45 WARN API VPN tunnel dropped user=student22 ip=10.0.15.44
+2026-05-07 14:55:56 WARN DNS Remote connection established user=lturner ip=192.168.5.90
+2026-05-07 14:56:42 ERROR CLASS Failed login attempt user=rwilson ip=192.168.2.44
+2026-05-07 14:57:47 INFO API Device connected user=lturner ip=10.0.15.44
+2026-05-07 14:58:32 ERROR DHCP Schedule updated user=pparker ip=10.0.15.44
+2026-05-07 15:00:00 INFO CAMERA Motion detected user=rwilson ip=10.0.16.88
+2026-05-07 15:00:13 INFO DB Homework uploaded user=lturner ip=10.0.16.88
+2026-05-07 15:00:58 WARN EMAIL Exam schedule published user=asmith ip=10.0.15.44

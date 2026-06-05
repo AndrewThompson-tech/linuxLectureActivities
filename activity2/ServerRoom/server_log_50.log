@@ -1,0 +1,53 @@
+2026-05-07 14:13:46 INFO CLASS Backup completed user=student22 ip=10.0.14.22
+2026-05-07 14:14:15 INFO LMS Connection timeout user=asmith ip=10.0.16.88
+2026-05-07 14:14:50 WARN SECURITY Homework uploaded user=admin01 ip=192.168.2.44
+2026-05-07 14:15:17 WARN CLASS Unauthorized request detected user=pparker ip=10.0.16.88
+2026-05-07 14:16:37 ERROR API Schedule updated user=asmith ip=10.0.14.22
+2026-05-07 14:18:02 ERROR DHCP Database replication lag user=asmith ip=10.0.15.44
+2026-05-07 14:18:49 INFO CLASS Request completed user=kmiller ip=10.0.15.44
+2026-05-07 14:19:40 INFO BACKUP Homework uploaded user=pparker ip=192.168.5.90
+2026-05-07 14:20:42 WARN NETWORK Large file upload detected user=admin01 ip=192.168.2.44
+2026-05-07 14:21:09 WARN PRINT Failed login attempt user=student22 ip=10.0.16.88
+2026-05-07 14:21:28 ERROR AUTH Request completed user=jdoe ip=192.168.5.90
+2026-05-07 14:22:37 ERROR DHCP Token validation failed user=teacherA ip=192.168.2.44
+2026-05-07 14:23:25 INFO CAMERA File deleted user=mbrown ip=192.168.2.44
+2026-05-07 14:23:37 WARN DNS Disk usage exceeded threshold user=lturner ip=192.168.2.44
+2026-05-07 14:24:38 WARN DB Printer offline user=asmith ip=10.0.14.22
+2026-05-07 14:25:07 INFO AUTH Assignment graded user=mbrown ip=192.168.2.44
+2026-05-07 14:26:08 INFO AUTH Backup completed user=admin01 ip=192.168.2.44
+2026-05-07 14:27:22 WARN NETWORK Unauthorized request detected user=jdoe ip=10.0.15.44
+2026-05-07 14:27:54 INFO BACKUP Exam schedule published user=lturner ip=192.168.2.44
+2026-05-07 14:28:50 WARN FILE VPN tunnel dropped user=lturner ip=10.0.15.44
+2026-05-07 14:29:36 ERROR WIFI Snapshot created user=pparker ip=192.168.2.44
+2026-05-07 14:30:19 ERROR PRINT Schedule updated user=pparker ip=10.0.14.22
+2026-05-07 14:31:01 ERROR DB VPN tunnel dropped user=pparker ip=10.0.16.88
+2026-05-07 14:32:11 ERROR WIFI Backup completed user=jdoe ip=192.168.5.90
+2026-05-07 14:33:32 WARN DHCP Schedule updated user=kmiller ip=10.0.15.44
+2026-05-07 14:34:11 ERROR CAMERA Guest network enabled user=student22 ip=10.0.15.44
+2026-05-07 14:34:49 WARN LMS Remote connection established user=kmiller ip=192.168.2.44
+2026-05-07 14:35:39 WARN API Unauthorized request detected user=kmiller ip=10.0.14.22
+2026-05-07 14:35:53 ERROR API Firewall rule conflict detected user=asmith ip=10.0.14.22
+2026-05-07 14:37:19 WARN DB Homework uploaded user=teacherA ip=10.0.16.88
+2026-05-07 14:37:41 WARN CLASS Homework uploaded user=admin01 ip=10.0.16.88
+2026-05-07 14:38:00 WARN CLASS Snapshot created user=rwilson ip=10.0.15.44
+2026-05-07 14:39:24 WARN FILE Failed login attempt user=pparker ip=192.168.2.44
+2026-05-07 14:40:04 WARN API Backup completed user=asmith ip=192.168.2.44
+2026-05-07 14:41:08 ERROR BACKUP Student login successful user=admin01 ip=10.0.14.22
+2026-05-07 14:42:35 ERROR LMS Printer offline user=mbrown ip=10.0.14.22
+2026-05-07 14:43:25 INFO BACKUP Snapshot created user=admin01 ip=192.168.2.44
+2026-05-07 14:44:28 ERROR WIFI Exam schedule published user=lturner ip=10.0.14.22
+2026-05-07 14:45:55 INFO LMS Exam schedule published user=admin01 ip=192.168.5.90
+2026-05-07 14:46:33 ERROR EMAIL Homework uploaded user=mbrown ip=10.0.16.88
+2026-05-07 14:47:37 WARN WIFI Backup completed user=lturner ip=10.0.16.88
+2026-05-07 14:47:53 INFO CAMERA Firewall rule conflict detected user=pparker ip=192.168.5.90
+2026-05-07 14:48:19 INFO DNS Attendance synced user=jdoe ip=192.168.5.90
+2026-05-07 14:49:30 INFO CAMERA Assignment graded user=teacherA ip=192.168.5.90
+2026-05-07 14:50:25 INFO AUTH Large file upload detected user=teacherA ip=10.0.14.22
+2026-05-07 14:51:28 INFO WIFI Connection timeout user=lturner ip=192.168.5.90
+2026-05-07 14:52:27 WARN DHCP Token validation failed user=admin01 ip=192.168.5.90
+2026-05-07 14:53:37 ERROR DHCP VPN tunnel dropped user=mbrown ip=10.0.16.88
+2026-05-07 14:54:42 INFO AUTH Attendance synced user=pparker ip=10.0.16.88
+2026-05-07 14:55:36 INFO CLASS Request completed user=kmiller ip=10.0.14.22
+2026-05-07 14:55:58 ERROR NETWORK Unauthorized request detected user=lturner ip=10.0.15.44
+2026-05-07 14:57:24 WARN PRINT Unauthorized request detected user=mbrown ip=10.0.15.44
+2026-05-07 14:58:52 INFO PRINT Attendance synced user=asmith ip=192.168.5.90

@@ -1,0 +1,53 @@
+2026-05-07 14:13:46 WARN PRINT Firewall rule conflict detected user=student22 ip=192.168.2.44
+2026-05-07 14:14:59 INFO PRINT Failed login attempt user=kmiller ip=10.0.15.44
+2026-05-07 14:15:29 WARN API Assignment graded user=rwilson ip=192.168.5.90
+2026-05-07 14:16:48 INFO API Snapshot created user=jdoe ip=192.168.5.90
+2026-05-07 14:18:02 INFO LMS Firewall rule conflict detected user=rwilson ip=192.168.2.44
+2026-05-07 14:19:24 WARN DNS Device connected user=student22 ip=10.0.15.44
+2026-05-07 14:20:50 ERROR CLASS Database replication lag user=admin01 ip=192.168.5.90
+2026-05-07 14:22:15 INFO LMS Request completed user=admin01 ip=10.0.14.22
+2026-05-07 14:22:39 INFO API Database replication lag user=student22 ip=10.0.15.44
+2026-05-07 14:23:03 INFO BACKUP Connection timeout user=admin01 ip=192.168.2.44
+2026-05-07 14:24:10 WARN BACKUP Remote connection established user=jdoe ip=192.168.2.44
+2026-05-07 14:24:56 ERROR DNS File deleted user=admin01 ip=192.168.2.44
+2026-05-07 14:26:01 INFO API Attendance synced user=teacherA ip=10.0.16.88
+2026-05-07 14:27:11 WARN CLASS Token validation failed user=rwilson ip=10.0.14.22
+2026-05-07 14:27:52 ERROR DHCP Database replication lag user=pparker ip=192.168.2.44
+2026-05-07 14:28:24 ERROR FILE Connection timeout user=rwilson ip=10.0.14.22
+2026-05-07 14:29:41 ERROR AUTH Password expiration warning user=asmith ip=10.0.16.88
+2026-05-07 14:30:17 WARN EMAIL Motion detected user=lturner ip=192.168.5.90
+2026-05-07 14:30:41 WARN DNS Attendance synced user=pparker ip=10.0.16.88
+2026-05-07 14:32:05 WARN WIFI VPN tunnel dropped user=teacherA ip=192.168.2.44
+2026-05-07 14:32:55 ERROR NETWORK Schedule updated user=pparker ip=192.168.5.90
+2026-05-07 14:33:10 INFO EMAIL File deleted user=asmith ip=192.168.5.90
+2026-05-07 14:33:59 INFO NETWORK Firewall rule conflict detected user=pparker ip=10.0.16.88
+2026-05-07 14:35:26 ERROR DNS Exam schedule published user=admin01 ip=192.168.2.44
+2026-05-07 14:35:59 WARN DHCP Schedule updated user=rwilson ip=192.168.5.90
+2026-05-07 14:36:16 WARN SECURITY Token validation failed user=asmith ip=10.0.15.44
+2026-05-07 14:36:28 ERROR DHCP Schedule updated user=teacherA ip=10.0.16.88
+2026-05-07 14:37:56 WARN WIFI VPN tunnel dropped user=rwilson ip=192.168.5.90
+2026-05-07 14:39:09 WARN CLASS Guest network enabled user=jdoe ip=192.168.5.90
+2026-05-07 14:39:32 WARN LMS Unauthorized request detected user=pparker ip=10.0.16.88
+2026-05-07 14:40:27 INFO AUTH Remote connection established user=admin01 ip=192.168.2.44
+2026-05-07 14:41:01 WARN FILE Attendance synced user=asmith ip=192.168.2.44
+2026-05-07 14:41:31 ERROR PRINT Unauthorized request detected user=mbrown ip=192.168.2.44
+2026-05-07 14:42:50 INFO WIFI Backup completed user=student22 ip=192.168.2.44
+2026-05-07 14:43:53 INFO CAMERA Remote connection established user=mbrown ip=10.0.14.22
+2026-05-07 14:44:42 INFO WIFI Unauthorized request detected user=kmiller ip=10.0.14.22
+2026-05-07 14:45:56 INFO DB Snapshot created user=kmiller ip=10.0.15.44
+2026-05-07 14:46:07 WARN LMS Motion detected user=mbrown ip=10.0.15.44
+2026-05-07 14:47:37 WARN BACKUP Attendance synced user=teacherA ip=10.0.16.88
+2026-05-07 14:48:33 ERROR CLASS Schedule updated user=admin01 ip=192.168.2.44
+2026-05-07 14:48:47 INFO CLASS Connection timeout user=pparker ip=10.0.15.44
+2026-05-07 14:49:04 INFO FILE Large file upload detected user=mbrown ip=10.0.16.88
+2026-05-07 14:50:15 WARN API Guest network enabled user=student22 ip=192.168.5.90
+2026-05-07 14:50:33 ERROR SECURITY Guest network enabled user=admin01 ip=192.168.5.90
+2026-05-07 14:51:32 WARN DNS Assignment graded user=mbrown ip=192.168.5.90
+2026-05-07 14:52:12 INFO WIFI Firewall rule conflict detected user=student22 ip=192.168.2.44
+2026-05-07 14:52:38 ERROR NETWORK VPN tunnel dropped user=teacherA ip=192.168.5.90
+2026-05-07 14:53:29 INFO DNS Guest network enabled user=asmith ip=192.168.2.44
+2026-05-07 14:54:17 INFO DNS Password expiration warning user=kmiller ip=10.0.14.22
+2026-05-07 14:55:38 WARN DHCP Request completed user=asmith ip=10.0.14.22
+2026-05-07 14:55:57 WARN LMS Attendance synced user=teacherA ip=10.0.15.44
+2026-05-07 14:56:56 WARN CAMERA Guest network enabled user=pparker ip=192.168.5.90
+2026-05-07 14:58:23 WARN SECURITY Printer offline user=mbrown ip=10.0.14.22

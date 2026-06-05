@@ -1,0 +1,53 @@
+2026-05-07 14:13:46 ERROR SECURITY VPN tunnel dropped user=lturner ip=192.168.5.90
+2026-05-07 14:14:52 ERROR NETWORK Remote connection established user=teacherA ip=192.168.2.44
+2026-05-07 14:15:54 ERROR DHCP Connection timeout user=jdoe ip=192.168.2.44
+2026-05-07 14:17:23 WARN FILE Guest network enabled user=admin01 ip=10.0.15.44
+2026-05-07 14:18:00 INFO NETWORK Schedule updated user=rwilson ip=192.168.5.90
+2026-05-07 14:18:20 WARN BACKUP Exam schedule published user=mbrown ip=10.0.16.88
+2026-05-07 14:19:10 INFO SECURITY VPN tunnel dropped user=student22 ip=192.168.5.90
+2026-05-07 14:20:35 ERROR CAMERA Homework uploaded user=pparker ip=10.0.16.88
+2026-05-07 14:22:00 WARN DB Firewall rule conflict detected user=student22 ip=10.0.15.44
+2026-05-07 14:22:59 WARN DB Schedule updated user=student22 ip=10.0.16.88
+2026-05-07 14:24:05 ERROR AUTH Failed login attempt user=pparker ip=10.0.16.88
+2026-05-07 14:24:20 ERROR PRINT Printer offline user=rwilson ip=10.0.16.88
+2026-05-07 14:25:36 ERROR AUTH Token validation failed user=teacherA ip=192.168.5.90
+2026-05-07 14:25:51 WARN API Backup completed user=mbrown ip=192.168.5.90
+2026-05-07 14:26:38 INFO DHCP Firewall rule conflict detected user=rwilson ip=10.0.14.22
+2026-05-07 14:27:11 ERROR AUTH Homework uploaded user=mbrown ip=10.0.14.22
+2026-05-07 14:27:39 ERROR NETWORK Motion detected user=jdoe ip=10.0.14.22
+2026-05-07 14:29:07 INFO CLASS Student login successful user=student22 ip=192.168.5.90
+2026-05-07 14:29:57 WARN DB VPN tunnel dropped user=rwilson ip=10.0.14.22
+2026-05-07 14:31:06 INFO CLASS Request completed user=jdoe ip=192.168.5.90
+2026-05-07 14:32:00 INFO CAMERA Student login successful user=rwilson ip=10.0.14.22
+2026-05-07 14:32:38 INFO CLASS Firewall rule conflict detected user=asmith ip=10.0.14.22
+2026-05-07 14:32:56 ERROR NETWORK Homework uploaded user=asmith ip=192.168.5.90
+2026-05-07 14:34:21 ERROR LMS Unauthorized request detected user=admin01 ip=10.0.16.88
+2026-05-07 14:35:33 WARN DHCP Assignment graded user=jdoe ip=192.168.5.90
+2026-05-07 14:36:22 INFO WIFI Password expiration warning user=admin01 ip=10.0.14.22
+2026-05-07 14:36:32 ERROR NETWORK Remote connection established user=teacherA ip=192.168.5.90
+2026-05-07 14:36:43 INFO DHCP Backup completed user=pparker ip=10.0.15.44
+2026-05-07 14:37:35 ERROR API Assignment graded user=teacherA ip=192.168.5.90
+2026-05-07 14:38:22 INFO LMS Schedule updated user=pparker ip=192.168.5.90
+2026-05-07 14:39:43 INFO PRINT Firewall rule conflict detected user=admin01 ip=192.168.2.44
+2026-05-07 14:40:49 INFO LMS Device connected user=pparker ip=10.0.14.22
+2026-05-07 14:41:57 ERROR BACKUP Printer offline user=rwilson ip=10.0.15.44
+2026-05-07 14:42:21 ERROR NETWORK Device connected user=asmith ip=10.0.14.22
+2026-05-07 14:42:42 WARN FILE Guest network enabled user=teacherA ip=10.0.15.44
+2026-05-07 14:43:18 INFO DB Backup completed user=mbrown ip=192.168.2.44
+2026-05-07 14:44:43 INFO API Connection timeout user=admin01 ip=192.168.5.90
+2026-05-07 14:45:53 INFO LMS Disk usage exceeded threshold user=lturner ip=192.168.2.44
+2026-05-07 14:46:41 ERROR CAMERA Remote connection established user=asmith ip=10.0.14.22
+2026-05-07 14:47:18 ERROR PRINT Guest network enabled user=pparker ip=192.168.5.90
+2026-05-07 14:47:55 INFO EMAIL Printer offline user=mbrown ip=10.0.15.44
+2026-05-07 14:49:02 INFO FILE Password expiration warning user=mbrown ip=192.168.2.44
+2026-05-07 14:49:22 WARN NETWORK Attendance synced user=admin01 ip=192.168.2.44
+2026-05-07 14:50:35 INFO SECURITY Database replication lag user=rwilson ip=192.168.2.44
+2026-05-07 14:51:29 INFO CAMERA Homework uploaded user=asmith ip=10.0.14.22
+2026-05-07 14:51:46 ERROR LMS Schedule updated user=student22 ip=10.0.15.44
+2026-05-07 14:53:03 INFO API Request completed user=jdoe ip=192.168.5.90
+2026-05-07 14:54:04 INFO DB Motion detected user=jdoe ip=192.168.2.44
+2026-05-07 14:54:54 INFO API Exam schedule published user=student22 ip=10.0.14.22
+2026-05-07 14:55:27 ERROR DB Device connected user=admin01 ip=10.0.16.88
+2026-05-07 14:56:09 INFO SECURITY Database replication lag user=pparker ip=10.0.14.22
+2026-05-07 14:57:14 ERROR LMS Token validation failed user=lturner ip=10.0.15.44
+2026-05-07 14:58:34 INFO SECURITY Failed login attempt user=teacherA ip=10.0.15.44

@@ -1,0 +1,53 @@
+2026-05-07 14:13:46 ERROR CLASS VPN tunnel dropped user=pparker ip=10.0.15.44
+2026-05-07 14:14:22 ERROR CAMERA Attendance synced user=teacherA ip=192.168.5.90
+2026-05-07 14:14:58 WARN WIFI Homework uploaded user=student22 ip=192.168.5.90
+2026-05-07 14:15:50 WARN DHCP Assignment graded user=mbrown ip=192.168.5.90
+2026-05-07 14:16:20 WARN LMS Assignment graded user=pparker ip=10.0.15.44
+2026-05-07 14:16:47 ERROR DB Disk usage exceeded threshold user=jdoe ip=10.0.15.44
+2026-05-07 14:17:26 ERROR PRINT Firewall rule conflict detected user=mbrown ip=192.168.5.90
+2026-05-07 14:18:29 INFO BACKUP Disk usage exceeded threshold user=asmith ip=192.168.5.90
+2026-05-07 14:19:56 WARN EMAIL Printer offline user=admin01 ip=10.0.16.88
+2026-05-07 14:21:10 INFO AUTH Student login successful user=pparker ip=10.0.15.44
+2026-05-07 14:22:35 WARN EMAIL Disk usage exceeded threshold user=admin01 ip=10.0.15.44
+2026-05-07 14:23:24 WARN AUTH Schedule updated user=admin01 ip=10.0.14.22
+2026-05-07 14:24:13 INFO EMAIL VPN tunnel dropped user=asmith ip=192.168.2.44
+2026-05-07 14:25:39 INFO DHCP File deleted user=teacherA ip=192.168.2.44
+2026-05-07 14:26:30 WARN FILE Student login successful user=mbrown ip=192.168.2.44
+2026-05-07 14:26:47 INFO FILE Student login successful user=jdoe ip=10.0.16.88
+2026-05-07 14:27:04 ERROR LMS Schedule updated user=kmiller ip=192.168.5.90
+2026-05-07 14:28:29 INFO SECURITY Attendance synced user=asmith ip=10.0.15.44
+2026-05-07 14:28:39 INFO FILE File deleted user=mbrown ip=192.168.2.44
+2026-05-07 14:29:56 ERROR EMAIL Snapshot created user=rwilson ip=10.0.16.88
+2026-05-07 14:30:42 INFO DHCP Printer offline user=pparker ip=192.168.2.44
+2026-05-07 14:31:37 ERROR CAMERA Failed login attempt user=pparker ip=192.168.2.44
+2026-05-07 14:32:36 WARN LMS Homework uploaded user=admin01 ip=192.168.5.90
+2026-05-07 14:32:59 ERROR BACKUP Assignment graded user=jdoe ip=10.0.16.88
+2026-05-07 14:33:56 WARN API Failed login attempt user=pparker ip=10.0.16.88
+2026-05-07 14:35:01 ERROR LMS VPN tunnel dropped user=mbrown ip=10.0.16.88
+2026-05-07 14:35:36 INFO PRINT Snapshot created user=jdoe ip=10.0.16.88
+2026-05-07 14:36:18 ERROR WIFI Password expiration warning user=student22 ip=10.0.15.44
+2026-05-07 14:37:04 INFO DNS Connection timeout user=teacherA ip=10.0.16.88
+2026-05-07 14:38:19 ERROR BACKUP Request completed user=student22 ip=192.168.5.90
+2026-05-07 14:39:19 INFO SECURITY Device connected user=student22 ip=10.0.14.22
+2026-05-07 14:40:23 ERROR EMAIL Exam schedule published user=jdoe ip=192.168.5.90
+2026-05-07 14:40:59 WARN EMAIL Attendance synced user=jdoe ip=10.0.14.22
+2026-05-07 14:41:42 ERROR EMAIL Device connected user=pparker ip=192.168.2.44
+2026-05-07 14:42:26 WARN EMAIL Connection timeout user=teacherA ip=192.168.5.90
+2026-05-07 14:42:36 WARN CAMERA Attendance synced user=student22 ip=192.168.2.44
+2026-05-07 14:44:02 INFO FILE Large file upload detected user=rwilson ip=192.168.2.44
+2026-05-07 14:44:36 ERROR API Exam schedule published user=admin01 ip=10.0.16.88
+2026-05-07 14:46:01 INFO SECURITY Snapshot created user=kmiller ip=10.0.14.22
+2026-05-07 14:46:15 ERROR BACKUP Failed login attempt user=student22 ip=10.0.14.22
+2026-05-07 14:47:27 INFO FILE Exam schedule published user=pparker ip=10.0.16.88
+2026-05-07 14:47:45 ERROR PRINT Printer offline user=kmiller ip=192.168.5.90
+2026-05-07 14:48:14 WARN BACKUP Remote connection established user=lturner ip=10.0.15.44
+2026-05-07 14:49:12 INFO DNS Large file upload detected user=admin01 ip=10.0.15.44
+2026-05-07 14:49:33 WARN CLASS Motion detected user=admin01 ip=10.0.14.22
+2026-05-07 14:49:58 ERROR CAMERA Schedule updated user=pparker ip=192.168.5.90
+2026-05-07 14:50:53 ERROR BACKUP File deleted user=pparker ip=192.168.2.44
+2026-05-07 14:51:16 ERROR PRINT Printer offline user=jdoe ip=10.0.15.44
+2026-05-07 14:52:23 INFO WIFI Attendance synced user=student22 ip=10.0.16.88
+2026-05-07 14:53:37 ERROR DNS Motion detected user=asmith ip=10.0.14.22
+2026-05-07 14:54:38 WARN PRINT Unauthorized request detected user=kmiller ip=192.168.2.44
+2026-05-07 14:56:05 ERROR DNS Printer offline user=mbrown ip=192.168.5.90
+2026-05-07 14:56:17 WARN FILE Attendance synced user=admin01 ip=10.0.15.44

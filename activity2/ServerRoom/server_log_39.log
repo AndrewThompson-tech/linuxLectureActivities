@@ -1,0 +1,53 @@
+2026-05-07 14:13:46 INFO API Failed login attempt user=pparker ip=192.168.5.90
+2026-05-07 14:14:49 WARN SECURITY Firewall rule conflict detected user=mbrown ip=10.0.15.44
+2026-05-07 14:15:28 ERROR API Request completed user=jdoe ip=192.168.2.44
+2026-05-07 14:16:25 INFO SECURITY Password expiration warning user=kmiller ip=192.168.2.44
+2026-05-07 14:17:09 ERROR CAMERA Device connected user=mbrown ip=192.168.2.44
+2026-05-07 14:17:23 ERROR CLASS Request completed user=lturner ip=192.168.5.90
+2026-05-07 14:17:51 WARN DB Schedule updated user=lturner ip=192.168.2.44
+2026-05-07 14:19:15 ERROR WIFI Database replication lag user=kmiller ip=192.168.5.90
+2026-05-07 14:19:27 INFO CAMERA VPN tunnel dropped user=rwilson ip=10.0.16.88
+2026-05-07 14:20:14 INFO NETWORK VPN tunnel dropped user=asmith ip=192.168.2.44
+2026-05-07 14:20:53 ERROR FILE VPN tunnel dropped user=kmiller ip=192.168.2.44
+2026-05-07 14:21:12 ERROR CAMERA Password expiration warning user=teacherA ip=10.0.16.88
+2026-05-07 14:21:44 WARN CLASS Device connected user=lturner ip=10.0.14.22
+2026-05-07 14:22:34 INFO SECURITY Firewall rule conflict detected user=jdoe ip=10.0.16.88
+2026-05-07 14:23:09 ERROR DB Disk usage exceeded threshold user=student22 ip=192.168.5.90
+2026-05-07 14:23:53 WARN DNS Snapshot created user=pparker ip=10.0.16.88
+2026-05-07 14:24:48 INFO CLASS Large file upload detected user=jdoe ip=192.168.2.44
+2026-05-07 14:25:49 INFO DNS Assignment graded user=pparker ip=10.0.14.22
+2026-05-07 14:26:26 INFO NETWORK Remote connection established user=admin01 ip=10.0.16.88
+2026-05-07 14:26:47 WARN DHCP VPN tunnel dropped user=lturner ip=192.168.5.90
+2026-05-07 14:28:14 ERROR CAMERA Attendance synced user=admin01 ip=10.0.14.22
+2026-05-07 14:29:01 ERROR WIFI Password expiration warning user=lturner ip=192.168.5.90
+2026-05-07 14:29:51 WARN LMS VPN tunnel dropped user=admin01 ip=10.0.14.22
+2026-05-07 14:31:07 ERROR DB Device connected user=teacherA ip=10.0.16.88
+2026-05-07 14:31:37 WARN DB Failed login attempt user=student22 ip=192.168.2.44
+2026-05-07 14:32:37 INFO DNS Student login successful user=student22 ip=10.0.16.88
+2026-05-07 14:33:23 WARN PRINT Large file upload detected user=asmith ip=10.0.16.88
+2026-05-07 14:34:30 ERROR BACKUP File deleted user=lturner ip=192.168.2.44
+2026-05-07 14:35:29 WARN DNS Schedule updated user=teacherA ip=192.168.5.90
+2026-05-07 14:36:01 INFO API Remote connection established user=asmith ip=192.168.2.44
+2026-05-07 14:36:21 ERROR DNS Motion detected user=pparker ip=10.0.14.22
+2026-05-07 14:37:25 ERROR WIFI Student login successful user=kmiller ip=10.0.16.88
+2026-05-07 14:38:02 WARN CLASS Password expiration warning user=asmith ip=10.0.16.88
+2026-05-07 14:38:40 INFO FILE Snapshot created user=student22 ip=192.168.5.90
+2026-05-07 14:38:58 WARN LMS Connection timeout user=asmith ip=192.168.2.44
+2026-05-07 14:40:14 INFO CLASS Motion detected user=jdoe ip=10.0.16.88
+2026-05-07 14:41:17 INFO SECURITY Unauthorized request detected user=asmith ip=10.0.14.22
+2026-05-07 14:42:42 ERROR AUTH Database replication lag user=asmith ip=10.0.16.88
+2026-05-07 14:44:12 INFO CLASS Password expiration warning user=mbrown ip=10.0.14.22
+2026-05-07 14:44:23 INFO DNS Failed login attempt user=asmith ip=192.168.5.90
+2026-05-07 14:45:47 INFO DHCP Student login successful user=asmith ip=10.0.15.44
+2026-05-07 14:45:57 WARN PRINT Exam schedule published user=asmith ip=10.0.15.44
+2026-05-07 14:46:45 ERROR LMS Device connected user=mbrown ip=10.0.14.22
+2026-05-07 14:47:29 INFO DNS Assignment graded user=jdoe ip=192.168.5.90
+2026-05-07 14:48:41 ERROR WIFI Assignment graded user=student22 ip=192.168.5.90
+2026-05-07 14:49:13 WARN API Backup completed user=teacherA ip=192.168.5.90
+2026-05-07 14:50:13 WARN NETWORK Database replication lag user=teacherA ip=192.168.2.44
+2026-05-07 14:51:01 WARN DHCP Large file upload detected user=admin01 ip=10.0.15.44
+2026-05-07 14:51:57 INFO BACKUP Guest network enabled user=teacherA ip=192.168.5.90
+2026-05-07 14:52:52 INFO AUTH File deleted user=admin01 ip=10.0.14.22
+2026-05-07 14:53:21 ERROR LMS Exam schedule published user=student22 ip=192.168.2.44
+2026-05-07 14:54:07 ERROR DNS Device connected user=mbrown ip=10.0.14.22
+2026-05-07 14:55:07 ERROR DNS Exam schedule published user=pparker ip=192.168.2.44
